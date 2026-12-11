@@ -41,6 +41,9 @@ Le ministère ne publie pas les réponses. Les réponses affichées viennent de 
 
 Quand plusieurs fichiers répondent à la même question, leurs formulations sont réunies, sans doublons.
 
+### Choix du QCM : non publiés
+À l'examen, chaque question est un QCM à 4 choix. Ni les listes officielles ni les fichiers de réponses ne publient ces choix (les fichiers ne donnent que les bonnes réponses). 155 questions n'ont pas de sens complet sans eux (« Parmi ces pays, lequel… », « La peine de mort est : ») ; elles sont repérées par mots-clés dans `build_data.py` et portent la mention « QCM à l'examen ». Aucun choix n'est inventé.
+
 ### Contexte officiel (volet « Pour comprendre »)
 `contexte-officiel.json` : pour chaque question, affiché après la réponse.
 - **Fiche officielle** de [formation-civique.interieur.gouv.fr](https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/), choisie dans le thème qui porte la même étiquette que la question quand une fiche de ce thème convient. Les mentions légales de ce site interdisent la reproduction sans accord : la fiche est **seulement citée par un lien**, aucun texte n'en est repris.

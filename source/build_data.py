@@ -136,6 +136,15 @@ for r in recs:
     if not c['extraits']:
         ecarts.append(f"[contexte] Aucun extrait officiel retenu pour : « {r['question']} » (fiche formation-civique seulement)")
 
+# 4) Questions qui dépendent des choix du QCM. À l'examen, chaque question a 4 choix ; ni les listes officielles
+#    ni les fichiers de réponses ne les publient. Ces intitulés n'ont pas de sens complet sans eux : la page le signale.
+QCM = re.compile(r"(:\s*$|proposition|parmi|lequel|laquelle|lesquels|lesquelles|\bde ces\b|n'est pas|complétez|\[…\]|\.\.\.|"
+                 r"^quel(le)?s? (texte|pays|ville|île|symbole|exemple|plat|peintre|musée|monument|personnage|fête|mer|château|région|"
+                 r"département|musicien|écrivain|cathédrale|roi|mariage|action|situation|motif|droit|liberté|organisation|continent|"
+                 r"chaîne|obligation|condition|aide)\b)", re.I)
+for r in recs:
+    r['qcm'] = bool(QCM.search(r['question']))
+
 out = {
     'version': datetime.date.today().isoformat(),
     'themes': {THEME_ID[T]: T for T in THEMES},
@@ -151,4 +160,4 @@ open(os.path.join(HERE, 'ecarts.md'), 'w', encoding='utf-8').write('# Écarts re
 from collections import Counter
 print(len(recs), 'questions ;', {l: sum(l in r['niveaux'] for r in recs) for l in ['csp', 'cr', 'nat']},
       '; multi-niveaux :', Counter(len(r['niveaux']) for r in recs), '; sans réponse :', sum(not r['reponses'] for r in recs),
-      '; avec extrait officiel :', sum(bool(r['contexte']['extraits']) for r in recs), '; écarts :', len(ecarts))
+      '; choix QCM signalés :', sum(r['qcm'] for r in recs), '; avec extrait officiel :', sum(bool(r['contexte']['extraits']) for r in recs), '; écarts :', len(ecarts))
