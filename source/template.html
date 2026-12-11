@@ -71,9 +71,14 @@ details.more summary{cursor:pointer;padding:10px 14px;min-height:44px;font-weigh
 details.more .in{padding:0 14px 12px}
 details.more dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 8px}
 details.more dt{color:var(--muted)}details.more dd{margin:0}
-.glo{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
-.glo p{margin:4px 0}
-.glo .ref{color:var(--muted);font-size:.82rem}
+.ctx{border:1px solid var(--line);background:var(--card);padding:10px 12px;margin:0 0 12px;font-size:.93rem}
+.ctx h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px;color:var(--muted)}
+.ctx blockquote{margin:0 0 6px;padding:0 0 0 10px;border-left:3px solid var(--line)}
+.ctx .tag{display:inline-block;font-size:.78rem;font-weight:700;padding:1px 7px;margin:0 0 6px;border:1px solid currentColor}
+.ctx .tag.ok{color:var(--ok)}.ctx .tag.info{color:var(--muted)}
+.ctx p{margin:4px 0}
+.ctx .src{color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
+.ctx .fiche{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
 .note{font-size:.82rem;color:var(--muted)}
 .counter{font-size:.85rem;color:var(--muted);margin:0 0 8px}
 .levels{display:grid;gap:10px}
@@ -141,7 +146,7 @@ footer ul{padding-left:18px;margin:6px 0}
 </div>
 <footer>
  <div class="wrap">
-  <p><strong>Outil personnel de révision, non officiel.</strong> Il n'est ni produit ni validé par l'administration. Les intitulés des questions viennent des listes officielles ; les réponses proposées viennent de tiers et peuvent contenir des erreurs.</p>
+  <p><strong>Outil personnel de révision, non officiel.</strong> Il n'est ni produit ni validé par l'administration. Les intitulés des questions viennent des listes officielles ; les réponses proposées viennent de tiers et peuvent contenir des erreurs. Le contexte « Pour comprendre » cite des sites de l'État (formation-civique.interieur.gouv.fr, vie-publique.fr, service-public.gouv.fr).</p>
   <p>Sources officielles :</p>
   <ul>
    <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/" target="_blank" rel="noopener">Liste officielle des questions de connaissance – CSP</a></li>
@@ -181,18 +186,24 @@ function answersHTML(q){
   const items=q.reponses.flatMap(g=>g.liste);
   return `<div class="answers"><h3>Réponses proposées <span style="text-transform:none">(non officielles)</span></h3>${items.length?`<ul>${items.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:`<p class="none">Aucune réponse proposée dans les sources. Cherche-la dans les <a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener">fiches officielles par thématique</a>.</p>`}</div>`;
 }
+function ctxHTML(q){
+  const c=q.contexte||{extraits:[]},L=DATA.contexte_licence,f=c.fiche;
+  const ex=c.extraits.map(e=>`<span class="tag ${e.confirme?"ok":"info"}">${e.confirme?"✓ Confirmé par une source officielle":"Contexte officiel (ne tranche pas la réponse)"}</span>
+   <blockquote>${esc(e.texte)}</blockquote>
+   <p class="src">Source : <a href="${e.url}" target="_blank" rel="noopener">${esc(e.page)}</a>, ${esc(e.source)}${e.date?`, mise à jour du ${esc(e.date)}`:""}. Extrait reproduit sous <a href="${L.url}" target="_blank" rel="noopener">${esc(L.nom)}</a>.</p>`).join("");
+  return `<div class="ctx"><h3>Pour comprendre</h3>
+   ${ex||`<p class="note" style="margin:0 0 4px">Aucun extrait officiel trouvé pour cette question : vérifie la réponse avec la fiche officielle ci-dessous.</p>`}
+   ${f?`<p class="fiche">Fiche officielle : <a href="${f.url}" target="_blank" rel="noopener">${esc(f.titre)}</a>${f.fiche&&f.fiche!==f.titre?` (${esc(f.fiche)})`:""}<br><span class="src">formation-civique.interieur.gouv.fr · thème « <a href="${DATA.themes_url[q.theme]}" target="_blank" rel="noopener">${esc(DATA.themes[q.theme])}</a> »</span></p>`:""}
+  </div>`;
+}
 function moreHTML(q,open){
   const src=q.sources.map(s=>`<a href="${s.url}" target="_blank" rel="noopener">liste ${LVS[s.niveau]}, n° ${s.rang}</a>`).join(" · ");
   const rep=q.reponses.map(g=>`<a href="${g.page}" target="_blank" rel="noopener">${esc(g.auteur)}</a>`).join(", ")||"aucune";
-  const glo=q.glossaire.map(s=>DATA.glossaire[s]).filter(Boolean);
-  const gs=DATA.glossaire_source;
-  return `<details class="more"${open?" open":""}><summary>Niveau, thème, source${glo.length?" · En savoir plus":""}</summary><div class="in">
+  return `<details class="more"${open?" open":""}><summary>Niveau, thème, source</summary><div class="in">
    <dl><dt>Niveau</dt><dd>${q.niveaux.map(l=>DATA.niveaux[l]).join(", ")}</dd>
-   <dt>Thème</dt><dd>${esc(DATA.themes[q.theme])}</dd>
+   <dt>Thème</dt><dd><a href="${DATA.themes_url[q.theme]}" target="_blank" rel="noopener">${esc(DATA.themes[q.theme])}</a></dd>
    <dt>Question</dt><dd>${src}</dd>
    <dt>Réponses</dt><dd>${rep} (jeux de données tiers, Licence Ouverte)</dd></dl>
-   ${glo.map(g=>`<div class="glo"><p><b>En savoir plus : ${esc(g.terme)}</b></p><p>${esc(g.definition)}</p>${g.reference?`<p class="ref">${esc(g.reference)}</p>`:""}</div>`).join("")}
-   ${glo.length?`<p class="note">Glossaire : <a href="${gs.page}" target="_blank" rel="noopener">${esc(gs.producteur)}</a> (${esc(gs.licence)}), source non officielle.</p>`:""}
   </div></details>`;
 }
 
@@ -229,7 +240,7 @@ function renderCard(){
   const q=BY[DECK[POS]];
   if(!REVEAL||!SEEN[q.id])markSeen(q.id);
   box.innerHTML=`<article class="card" aria-live="polite">${badges(q)}<p class="theme">${esc(DATA.themes[q.theme])}</p><p class="q">${esc(q.question)}</p>
-   ${REVEAL?answersHTML(q):""}
+   ${REVEAL?answersHTML(q)+ctxHTML(q):""}
    <div class="row">${REVEAL?"":`<button class="btn primary grow" id="reveal">Révéler la réponse</button>`}
    <button class="btn" id="prev"${POS?"":" disabled"} aria-label="Question précédente">←</button>
    <button class="btn${REVEAL?" primary grow":""}" id="next">${POS+1<DECK.length?"Question suivante →":"Nouveau tirage ↻"}</button></div></article>
@@ -241,7 +252,7 @@ function renderCard(){
 
 /* ---------- Déjà vues ---------- */
 function itemHTML(q,cls,mk){
-  return `<details class="item ${cls||""}"><summary><span class="mk" aria-hidden="true">${mk||"·"}</span><span>${esc(q.question)}</span></summary><div class="in">${badges(q)}${answersHTML(q)}${moreHTML(q)}</div></details>`;
+  return `<details class="item ${cls||""}"><summary><span class="mk" aria-hidden="true">${mk||"·"}</span><span>${esc(q.question)}</span></summary><div class="in">${badges(q)}${answersHTML(q)}${ctxHTML(q)}${moreHTML(q)}</div></details>`;
 }
 function renderVues(){
   const ids=Object.keys(SEEN).filter(id=>BY[id]&&match(BY[id])).sort((a,b)=>SEEN[b].t-SEEN[a].t);
@@ -283,7 +294,7 @@ function renderExamQ(){
   $("exam").innerHTML=`<div class="examhead"><span>${LVS[EX.lvl]} · question ${EX.i+1} / ${n}</span><span id="ex-time">${clock()}</span></div>
   <div class="progress" aria-hidden="true"><i style="width:${EX.i/n*100}%"></i></div>
   <article class="card">${badges(q)}<p class="theme">${esc(DATA.themes[q.theme])}</p><p class="q">${esc(q.question)}</p>
-   ${EX.reveal?answersHTML(q)+`<p style="margin:0 0 8px;font-weight:600">Avais-tu la bonne réponse ?</p><div class="row"><button class="btn ok grow" data-res="ok">✓ Je savais</button><button class="btn ko grow" data-res="ko">✗ Je ne savais pas</button></div>`
+   ${EX.reveal?answersHTML(q)+ctxHTML(q)+`<p style="margin:0 0 8px;font-weight:600">Avais-tu la bonne réponse ?</p><div class="row"><button class="btn ok grow" data-res="ok">✓ Je savais</button><button class="btn ko grow" data-res="ko">✗ Je ne savais pas</button></div>`
    :`<button class="btn primary" id="ex-reveal" style="width:100%">Révéler la réponse</button>`}</article>
   <div class="row" style="justify-content:space-between"><button class="btn small" id="ex-quit">Abandonner</button><button class="btn small" id="ex-end"${Object.keys(EX.res).length?"":" disabled"}>Terminer maintenant</button></div>`;
   if(!EX.reveal)$("ex-reveal").onclick=()=>{EX.reveal=true;renderExamQ();};
@@ -326,10 +337,11 @@ function renderSources(){
   <p>Les mises en situation (12 questions sur 40 à l'examen) ne sont pas publiées : elles ne figurent pas ici.</p>
   <h3>Réponses : non officielles</h3>
   <p>${esc(DATA.avertissement_reponses)} Les sources : jeux « Examen civique – CSP » et « – CR » (compte admin-civique) et jeux de leqcmcivique.fr (CR, naturalisation). Quand plusieurs fichiers répondent à la même question, leurs formulations sont réunies.</p>
-  <h3>En savoir plus : glossaire</h3>
-  <p>Les définitions du volet « En savoir plus » viennent du <a href="${DATA.glossaire_source.page}" target="_blank" rel="noopener">glossaire des notions civiques</a> de ${esc(DATA.glossaire_source.producteur)} (${esc(DATA.glossaire_source.licence)}). Ce n'est pas une source du ministère.</p>
-  <h3>Pour réviser le fond</h3>
-  <p>Les <a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener">fiches par thématique</a> du site officiel de la formation civique.</p>`;
+  <h3>Pour comprendre : contexte officiel</h3>
+  <p>Après la réponse, chaque question affiche :</p>
+  <ul><li><b>une fiche officielle</b> du site <a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener">formation-civique.interieur.gouv.fr</a>, dans le thème qui porte la même étiquette que la question (${Object.keys(DATA.themes).map(t=>`<a href="${DATA.themes_url[t]}" target="_blank" rel="noopener">${esc(DATA.themes[t])}</a>`).join(", ")}). Ce site n'autorise pas la reproduction de ses textes : la fiche est seulement citée par un lien ;</li>
+  <li><b>un extrait officiel</b>, quand il en existe un, repris mot pour mot de <a href="https://www.vie-publique.fr/" target="_blank" rel="noopener">vie-publique.fr</a> ou de <a href="https://www.service-public.gouv.fr/" target="_blank" rel="noopener">service-public.gouv.fr</a> (sites de l'État édités par la DILA, textes sous <a href="${DATA.contexte_licence.url}" target="_blank" rel="noopener">${esc(DATA.contexte_licence.nom)}</a>), avec le titre de la page, sa date et le lien. « ✓ Confirmé » signifie que l'extrait énonce la réponse attendue ; sinon il donne seulement du contexte.</li></ul>
+  <p>${Q.filter(q=>q.contexte.extraits.length).length} questions sur ${Q.length} ont un extrait officiel, dont ${Q.filter(q=>q.contexte.extraits.some(e=>e.confirme)).length} qui confirme la réponse. Pour les autres, aucun extrait n'a été trouvé : rien n'a été rédigé à la place, la fiche officielle sert de référence.</p>`;
 }
 
 /* ---------- Onglets ---------- */

@@ -13,7 +13,7 @@ python source/build.py        # template.html + questions.json -> index.html
 ```
 
 ## Fonctionnalités
-- **Réviser** : cartes tirées au hasard, bouton « Révéler la réponse », volet « Niveau, thème, source · En savoir plus ». Filtres par niveau (badges de couleur) et par thème. Option « Seulement les nouvelles ».
+- **Réviser** : cartes tirées au hasard, bouton « Révéler la réponse » qui affiche les réponses proposées et le volet « Pour comprendre » (fiche officielle et extrait officiel sourcé), volet « Niveau, thème, source ». Filtres par niveau (badges de couleur) et par thème. Option « Seulement les nouvelles ».
 - **Examen blanc** : on choisit un niveau, puis 40 questions sont tirées et réparties entre les 5 thèmes au prorata de leur poids dans la liste. On s'auto-évalue (« Je savais » / « Je ne savais pas »). Le résumé donne le score sur 40, le seuil de 32 (80 %), le détail par thème, puis les questions à revoir et les questions sues, avec leurs réponses.
 - **Déjà vues** : historique stocké dans le navigateur (localStorage), avec le dernier résultat en examen blanc (✓ / ✗). On peut réviser ses ✗ ou réinitialiser l'historique.
 
@@ -41,8 +41,11 @@ Le ministère ne publie pas les réponses. Les réponses affichées viennent de 
 
 Quand plusieurs fichiers répondent à la même question, leurs formulations sont réunies, sans doublons.
 
-### Glossaire (volet « En savoir plus »)
-`glossaire-notions-civiques.json` : [glossaire de 81 notions](https://www.data.gouv.fr/datasets/examen-civique-naturalisation-preparation-a-lexamen-civique-francais) d'examenciviquenaturalisation.fr (Licence Ouverte 2.0). Ce n'est **pas** une source du ministère. Jusqu'à 2 notions sont rattachées à chaque question par mots-clés (263 questions en ont au moins une).
+### Contexte officiel (volet « Pour comprendre »)
+`contexte-officiel.json` : pour chaque question, affiché après la réponse.
+- **Fiche officielle** de [formation-civique.interieur.gouv.fr](https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/), choisie dans le thème qui porte la même étiquette que la question quand une fiche de ce thème convient. Les mentions légales de ce site interdisent la reproduction sans accord : la fiche est **seulement citée par un lien**, aucun texte n'en est repris.
+- **Extrait officiel** (297 questions sur 516, dont 243 où l'extrait énonce la réponse attendue) : un paragraphe repris mot pour mot de [vie-publique.fr](https://www.vie-publique.fr/) ou de [service-public.gouv.fr](https://www.service-public.gouv.fr/), sites de l'État édités par la DILA, sous [Licence Ouverte Etalab 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/), avec le titre de la page, sa date et son lien. Les paragraphes candidats ont été trouvés par recherche plein texte puis relus un par un ; un extrait n'est gardé que s'il porte sur la question.
+- Pour les 219 autres questions, aucun extrait officiel n'a été trouvé : rien n'est rédigé à la place, la fiche officielle sert de référence.
 
 ## Écarts entre les fichiers JSON et les listes officielles
 Liste complète générée : [`source/ecarts.md`](source/ecarts.md).
