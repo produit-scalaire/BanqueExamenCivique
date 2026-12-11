@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Examen civique · révision</title>
+__META__
+<style>
+/* Mobile d'abord : une colonne centrée. Couleurs inspirées du DSFR (bleu France, rouge Marianne), sans bloc-marque officiel. */
+:root{
+  --bg:#f6f6f6; --card:#ffffff; --ink:#161616; --muted:#5e5e5e; --line:#dddddd; --soft:#eeeef8;
+  --bleu:#000091; --bleu-ink:#ffffff; --rouge:#e1000f; --ok:#18753c; --ko:#ce0500;
+  --csp:#000091; --csp-ink:#ffffff; --cr:#a2001f; --cr-ink:#ffffff; --nat:#00795d; --nat-ink:#ffffff;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#161616; --card:#1e1e1e; --ink:#eeeeee; --muted:#a8a8a8; --line:#353535; --soft:#23233a;
+  --bleu:#8585f6; --bleu-ink:#161616; --rouge:#f95c5e; --ok:#27a658; --ko:#ff5655;
+  --csp:#8585f6; --csp-ink:#161616; --cr:#ff8d8d; --cr-ink:#161616; --nat:#34cb6a; --nat-ink:#161616;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5}
+a{color:var(--bleu)}
+button,select,input{font:inherit;color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left)) 40px max(14px,env(safe-area-inset-right))}
+.tricolore{height:4px;background:linear-gradient(90deg,var(--bleu) 0 33.3%,#fff 33.3% 66.6%,var(--rouge) 66.6%)}
+@media (prefers-color-scheme: dark){.tricolore{background:linear-gradient(90deg,var(--bleu) 0 33.3%,#ddd 33.3% 66.6%,var(--rouge) 66.6%)}}
+header.top{background:var(--card);border-bottom:1px solid var(--line)}
+header.top .wrap{padding-top:12px;padding-bottom:0}
+.title{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.title h1{font-size:1.25rem;margin:0;font-weight:800}
+.title small{color:var(--muted);font-size:.8rem}
+nav.tabs{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin:0 -4px}
+nav.tabs button{flex:1 0 auto;background:none;border:0;border-bottom:2px solid transparent;padding:10px 10px;min-height:44px;font-size:.92rem;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected="true"]{color:var(--bleu);border-bottom-color:var(--bleu)}
+main{padding-top:14px}
+h2{font-size:1.15rem;margin:0 0 8px}
+.lede{color:var(--muted);margin:0 0 12px;font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--bleu);padding:16px;margin:0 0 12px}
+.filters{display:flex;flex-direction:column;gap:10px;margin:0 0 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;min-height:40px;font-size:.9rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip .dot{width:10px;height:10px;border-radius:50%}
+.chip[aria-pressed="true"]{border-color:var(--ink);font-weight:700}
+.chip[aria-pressed="false"]{opacity:.65}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+select{min-height:44px;padding:8px 10px;border:1px solid var(--line);border-bottom:2px solid var(--ink);background:var(--card);border-radius:4px 4px 0 0;width:100%;font-size:16px}
+label.check{display:flex;gap:8px;align-items:center;min-height:40px;font-size:.95rem;cursor:pointer}
+label.check input{width:20px;height:20px;accent-color:var(--bleu)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+.badge{font-size:.72rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;padding:2px 8px;border-radius:4px}
+.b-csp{background:var(--csp);color:var(--csp-ink)}.b-cr{background:var(--cr);color:var(--cr-ink)}.b-nat{background:var(--nat);color:var(--nat-ink)}
+.dot.b-csp{background:var(--csp)}.dot.b-cr{background:var(--cr)}.dot.b-nat{background:var(--nat)}
+.theme{font-size:.8rem;color:var(--muted);margin:0 0 6px}
+.q{font-size:1.18rem;font-weight:700;line-height:1.4;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 16px;border:1px solid var(--bleu);background:var(--card);color:var(--bleu);font-weight:600;cursor:pointer;border-radius:0;font-size:.95rem}
+.btn.primary{background:var(--bleu);color:var(--bleu-ink)}
+.btn.ok{border-color:var(--ok);background:var(--ok);color:#fff}
+.btn.ko{border-color:var(--ko);background:var(--card);color:var(--ko)}
+.btn.small{min-height:36px;padding:6px 12px;font-size:.88rem}
+.btn[disabled]{opacity:.45;cursor:default}
+.grow{flex:1 1 0}
+.answers{border-left:3px solid var(--bleu);background:var(--soft);padding:10px 12px;margin:0 0 12px}
+.answers h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.03em;margin:0 0 6px;color:var(--muted)}
+.answers ul{margin:0;padding-left:20px}.answers li{margin:2px 0}
+.answers .none{margin:0;font-style:italic}
+details.more{background:var(--card);border:1px solid var(--line);margin:-4px 0 12px;font-size:.9rem}
+details.more summary{cursor:pointer;padding:10px 14px;min-height:44px;font-weight:600;color:var(--muted)}
+details.more .in{padding:0 14px 12px}
+details.more dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 8px}
+details.more dt{color:var(--muted)}details.more dd{margin:0}
+.glo{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.glo p{margin:4px 0}
+.glo .ref{color:var(--muted);font-size:.82rem}
+.note{font-size:.82rem;color:var(--muted)}
+.counter{font-size:.85rem;color:var(--muted);margin:0 0 8px}
+.levels{display:grid;gap:10px}
+.level{text-align:left;background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--bleu);padding:14px 16px;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.level b{font-size:1.05rem}.level span{color:var(--muted);font-size:.88rem}
+.progress{height:6px;background:var(--line);margin:0 0 10px;position:relative}
+.progress i{position:absolute;inset:0 auto 0 0;background:var(--bleu)}
+.examhead{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin:0 0 6px;font-variant-numeric:tabular-nums}
+.score{font-size:2.6rem;font-weight:800;line-height:1;margin:6px 0}
+.verdict{font-weight:700;font-size:1.1rem}
+.verdict.pass{color:var(--ok)}.verdict.fail{color:var(--ko)}
+.meter{position:relative;height:12px;background:var(--line);margin:12px 0 22px}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--bleu)}
+.meter .seuil{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.meter .seuil span{position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:.75rem;white-space:nowrap;color:var(--muted)}
+table.themes{width:100%;border-collapse:collapse;font-size:.9rem}
+table.themes td{padding:6px 0;border-bottom:1px solid var(--line)}
+table.themes td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:8px}
+.list{display:flex;flex-direction:column;gap:8px}
+details.item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line)}
+details.item.ok{border-left-color:var(--ok)}details.item.ko{border-left-color:var(--ko)}
+details.item summary{cursor:pointer;padding:10px 12px;display:flex;gap:8px;align-items:flex-start;min-height:44px}
+details.item summary::-webkit-details-marker{display:none}
+details.item summary .mk{flex:none;font-weight:800;width:1.2em}
+details.item.ok .mk{color:var(--ok)}details.item.ko .mk{color:var(--ko)}
+details.item .in{padding:0 12px 12px}
+details.item .answers{margin:0 0 6px}
+.empty{color:var(--muted);text-align:center;padding:24px 8px}
+.prose p,.prose li{font-size:.95rem}
+.prose h3{font-size:1rem;margin:18px 0 6px}
+footer{border-top:1px solid var(--line);background:var(--card);margin-top:24px;padding:16px 0 calc(16px + env(safe-area-inset-bottom));font-size:.85rem;color:var(--muted)}
+footer strong{color:var(--ink)}
+footer ul{padding-left:18px;margin:6px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:640px){.levels{grid-template-columns:repeat(3,1fr)}.filters{flex-direction:row;align-items:center;flex-wrap:wrap}.filters select{width:auto;min-width:260px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="tricolore" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="title"><h1>Examen civique · révision</h1><small>Outil personnel, non officiel</small></div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+   <button role="tab" data-tab="reviser" aria-selected="true">Réviser</button>
+   <button role="tab" data-tab="examen" aria-selected="false">Examen blanc</button>
+   <button role="tab" data-tab="vues" aria-selected="false">Déjà vues</button>
+   <button role="tab" data-tab="sources" aria-selected="false">Sources</button>
+  </nav>
+ </div>
+</header>
+<div class="wrap">
+<main>
+ <section id="tab-reviser" role="tabpanel">
+  <div class="filters" id="f-reviser"></div>
+  <p class="counter" id="rev-counter"></p>
+  <div id="rev-card"></div>
+ </section>
+ <section id="tab-examen" role="tabpanel" hidden><div id="exam"></div></section>
+ <section id="tab-vues" role="tabpanel" hidden>
+  <div class="filters" id="f-vues"></div>
+  <div id="vues"></div>
+ </section>
+ <section id="tab-sources" role="tabpanel" hidden><div class="prose" id="sources"></div></section>
+</main>
+</div>
+<footer>
+ <div class="wrap">
+  <p><strong>Outil personnel de révision, non officiel.</strong> Il n'est ni produit ni validé par l'administration. Les intitulés des questions viennent des listes officielles ; les réponses proposées viennent de tiers et peuvent contenir des erreurs.</p>
+  <p>Sources officielles :</p>
+  <ul>
+   <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/" target="_blank" rel="noopener">Liste officielle des questions de connaissance – CSP</a></li>
+   <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-cr/" target="_blank" rel="noopener">Liste officielle des questions de connaissance – CR</a></li>
+   <li><a href="https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html" target="_blank" rel="noopener">Questions de connaissance – Nationalité française</a></li>
+   <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/" target="_blank" rel="noopener">Informations générales sur l'examen civique</a></li>
+  </ul>
+  <p id="foot-version"></p>
+  <p>Aucune donnée envoyée : l'historique reste dans ce navigateur. <a href="__REPO__" target="_blank" rel="noopener">Code et données</a></p>
+ </div>
+</footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const DATA=JSON.parse(document.getElementById("data").textContent);
+const Q=DATA.questions, BY=Object.fromEntries(Q.map(q=>[q.id,q]));
+const LV=["csp","cr","nat"], LVS={csp:"CSP",cr:"CR",nat:"Naturalisation"};
+const PASS=32, N_EXAM=40;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+/* ---------- Stockage local ---------- */
+const store={
+  get(k,d){try{const v=localStorage.getItem("ec-"+k);return v?JSON.parse(v):d;}catch(_){return d;}},
+  set(k,v){try{localStorage.setItem("ec-"+k,JSON.stringify(v));}catch(_){}}
+};
+let SEEN=store.get("vues",{});            // id -> {n: nombre d'affichages, t: date, r: dernier résultat d'examen "ok"|"ko"}
+let PREF=Object.assign({niveaux:["csp","cr","nat"],theme:"",nouvelles:false},store.get("prefs",{}));
+function markSeen(id,res){const s=SEEN[id]||{n:0};s.n++;s.t=Date.now();if(res)s.r=res;SEEN[id]=s;store.set("vues",SEEN);}
+function setResult(id,res){const s=SEEN[id]||{n:1,t:Date.now()};s.r=res;SEEN[id]=s;store.set("vues",SEEN);}
+
+/* ---------- Rendu commun ---------- */
+const badges=q=>`<div class="badges">${q.niveaux.map(l=>`<span class="badge b-${l}">${LVS[l]}</span>`).join("")}</div>`;
+function answersHTML(q){
+  const items=q.reponses.flatMap(g=>g.liste);
+  return `<div class="answers"><h3>Réponses proposées <span style="text-transform:none">(non officielles)</span></h3>${items.length?`<ul>${items.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:`<p class="none">Aucune réponse proposée dans les sources. Cherche-la dans les <a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener">fiches officielles par thématique</a>.</p>`}</div>`;
+}
+function moreHTML(q,open){
+  const src=q.sources.map(s=>`<a href="${s.url}" target="_blank" rel="noopener">liste ${LVS[s.niveau]}, n° ${s.rang}</a>`).join(" · ");
+  const rep=q.reponses.map(g=>`<a href="${g.page}" target="_blank" rel="noopener">${esc(g.auteur)}</a>`).join(", ")||"aucune";
+  const glo=q.glossaire.map(s=>DATA.glossaire[s]).filter(Boolean);
+  const gs=DATA.glossaire_source;
+  return `<details class="more"${open?" open":""}><summary>Niveau, thème, source${glo.length?" · En savoir plus":""}</summary><div class="in">
+   <dl><dt>Niveau</dt><dd>${q.niveaux.map(l=>DATA.niveaux[l]).join(", ")}</dd>
+   <dt>Thème</dt><dd>${esc(DATA.themes[q.theme])}</dd>
+   <dt>Question</dt><dd>${src}</dd>
+   <dt>Réponses</dt><dd>${rep} (jeux de données tiers, Licence Ouverte)</dd></dl>
+   ${glo.map(g=>`<div class="glo"><p><b>En savoir plus : ${esc(g.terme)}</b></p><p>${esc(g.definition)}</p>${g.reference?`<p class="ref">${esc(g.reference)}</p>`:""}</div>`).join("")}
+   ${glo.length?`<p class="note">Glossaire : <a href="${gs.page}" target="_blank" rel="noopener">${esc(gs.producteur)}</a> (${esc(gs.licence)}), source non officielle.</p>`:""}
+  </div></details>`;
+}
+
+/* ---------- Filtres (Réviser et Déjà vues partagent le niveau et le thème) ---------- */
+function filtersHTML(withNew){
+  return `<div class="chips" role="group" aria-label="Niveaux">${LV.map(l=>`<button class="chip" data-lv="${l}" aria-pressed="${PREF.niveaux.includes(l)}"><span class="dot b-${l}"></span>${LVS[l]}</button>`).join("")}</div>
+  <label class="sr" for="th-${withNew?"r":"v"}">Thème</label>
+  <select id="th-${withNew?"r":"v"}" data-theme><option value="">Tous les thèmes</option>${Object.entries(DATA.themes).map(([k,v])=>`<option value="${k}"${PREF.theme===k?" selected":""}>${esc(v)}</option>`).join("")}</select>
+  ${withNew?`<label class="check"><input type="checkbox" id="only-new"${PREF.nouvelles?" checked":""}> Seulement les nouvelles</label>`:""}`;
+}
+function bindFilters(el,onChange){
+  el.querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{
+    const l=b.dataset.lv;let n=PREF.niveaux.includes(l)?PREF.niveaux.filter(x=>x!==l):[...PREF.niveaux,l];
+    if(!n.length)n=[l];PREF.niveaux=LV.filter(x=>n.includes(x));store.set("prefs",PREF);renderFilters();onChange();});
+  el.querySelector("[data-theme]").onchange=e=>{PREF.theme=e.target.value;store.set("prefs",PREF);renderFilters();onChange();};
+  const on=el.querySelector("#only-new");if(on)on.onchange=e=>{PREF.nouvelles=e.target.checked;store.set("prefs",PREF);onChange();};
+}
+function renderFilters(){
+  $("f-reviser").innerHTML=filtersHTML(true);bindFilters($("f-reviser"),newDeck);
+  $("f-vues").innerHTML=filtersHTML(false);bindFilters($("f-vues"),renderVues);
+}
+const match=q=>q.niveaux.some(l=>PREF.niveaux.includes(l))&&(!PREF.theme||q.theme===PREF.theme);
+
+/* ---------- Mode révision ---------- */
+let DECK=[],POS=0,REVEAL=false;
+function newDeck(){
+  DECK=shuffle(Q.filter(q=>match(q)&&(!PREF.nouvelles||!SEEN[q.id])).map(q=>q.id));POS=0;REVEAL=false;renderCard();
+}
+function renderCard(){
+  const pool=Q.filter(match),seen=pool.filter(q=>SEEN[q.id]).length;
+  $("rev-counter").textContent=`${pool.length} questions dans ce filtre · ${seen} déjà vue${seen>1?"s":""}`+(DECK.length?` · carte ${POS+1} / ${DECK.length}`:"");
+  const box=$("rev-card");
+  if(!DECK.length){box.innerHTML=`<div class="card empty">${PREF.nouvelles?"Toutes les questions de ce filtre ont déjà été vues. Décoche « Seulement les nouvelles » ou réinitialise l'historique dans « Déjà vues ».":"Aucune question pour ce filtre."}</div>`;return;}
+  const q=BY[DECK[POS]];
+  if(!REVEAL||!SEEN[q.id])markSeen(q.id);
+  box.innerHTML=`<article class="card" aria-live="polite">${badges(q)}<p class="theme">${esc(DATA.themes[q.theme])}</p><p class="q">${esc(q.question)}</p>
+   ${REVEAL?answersHTML(q):""}
+   <div class="row">${REVEAL?"":`<button class="btn primary grow" id="reveal">Révéler la réponse</button>`}
+   <button class="btn" id="prev"${POS?"":" disabled"} aria-label="Question précédente">←</button>
+   <button class="btn${REVEAL?" primary grow":""}" id="next">${POS+1<DECK.length?"Question suivante →":"Nouveau tirage ↻"}</button></div></article>
+   ${moreHTML(q)}`;
+  if(!REVEAL)$("reveal").onclick=()=>{REVEAL=true;renderCard();};
+  $("prev").onclick=()=>{if(POS){POS--;REVEAL=false;renderCard();}};
+  $("next").onclick=()=>{if(POS+1<DECK.length){POS++;REVEAL=false;renderCard();}else newDeck();scrollTo({top:0});};
+}
+
+/* ---------- Déjà vues ---------- */
+function itemHTML(q,cls,mk){
+  return `<details class="item ${cls||""}"><summary><span class="mk" aria-hidden="true">${mk||"·"}</span><span>${esc(q.question)}</span></summary><div class="in">${badges(q)}${answersHTML(q)}${moreHTML(q)}</div></details>`;
+}
+function renderVues(){
+  const ids=Object.keys(SEEN).filter(id=>BY[id]&&match(BY[id])).sort((a,b)=>SEEN[b].t-SEEN[a].t);
+  const total=Object.keys(SEEN).filter(id=>BY[id]).length;
+  $("vues").innerHTML=`<p class="counter">${ids.length} question${ids.length>1?"s":""} vue${ids.length>1?"s":""} dans ce filtre (${total} au total sur ${Q.length}). Les plus récentes d'abord ; ✓ / ✗ : dernier résultat en examen blanc.</p>
+   <div class="list">${ids.length?ids.map(id=>{const r=SEEN[id].r;return itemHTML(BY[id],r||"",r==="ok"?"✓":r==="ko"?"✗":"·");}).join(""):`<div class="card empty">Aucune question vue pour l'instant.</div>`}</div>
+   <div class="row" style="margin-top:14px"><button class="btn small" id="review-ko">Réviser mes ✗</button><button class="btn small ko" id="reset">Réinitialiser l'historique</button></div>`;
+  $("reset").onclick=()=>{if(confirm("Effacer l'historique des questions vues et des résultats d'examen ?")){SEEN={};store.set("vues",SEEN);renderVues();newDeck();}};
+  const ko=ids.filter(id=>SEEN[id].r==="ko");$("review-ko").disabled=!ko.length;
+  $("review-ko").onclick=()=>{DECK=shuffle(ko);POS=0;REVEAL=false;showTab("reviser");renderCard();};
+}
+
+/* ---------- Examen blanc ---------- */
+let EX=null;
+function drawExam(lvl){
+  const pool=Q.filter(q=>q.niveaux.includes(lvl)),themes=Object.keys(DATA.themes);
+  const by=Object.fromEntries(themes.map(t=>[t,shuffle(pool.filter(q=>q.theme===t))]));
+  // Répartition proportionnelle à la taille de chaque thème dans la liste (plus forts restes)
+  const raw=themes.map(t=>({t,x:by[t].length*N_EXAM/pool.length}));
+  raw.forEach(r=>r.n=Math.floor(r.x));let left=N_EXAM-raw.reduce((s,r)=>s+r.n,0);
+  raw.slice().sort((a,b)=>(b.x-b.n)-(a.x-a.n)).forEach(r=>{if(left>0&&r.n<by[r.t].length){r.n++;left--;}});
+  return shuffle(raw.flatMap(r=>by[r.t].slice(0,r.n).map(q=>q.id)));
+}
+function renderExamStart(){
+  EX=null;stopTimer();
+  $("exam").innerHTML=`<h2>Examen blanc</h2>
+  <p class="lede">40 questions tirées au hasard dans la liste choisie, réparties entre les 5 thèmes au prorata de leur poids dans la liste. Pour chaque question : réfléchis, révèle la réponse, puis dis honnêtement si tu savais. Seuil de réussite : ${PASS}/40 (80 %).</p>
+  <div class="levels">${LV.map(l=>{const n=Q.filter(q=>q.niveaux.includes(l)).length;return `<button class="level" data-lv-exam="${l}"><span class="badges" style="margin:0"><span class="badge b-${l}">${LVS[l]}</span></span><b>${DATA.niveaux[l]}</b><span>${n} questions officielles</span></button>`;}).join("")}</div>
+  <p class="note" style="margin-top:12px">Différences avec l'examen réel : le vrai examen est un QCM (1 bonne réponse sur 4) de 45 minutes, avec 28 questions de connaissance et 12 mises en situation, qui ne sont pas publiques. Ici, les 40 questions sont des questions de connaissance, en réponse libre et auto-évaluée.</p>`;
+  $("exam").querySelectorAll("[data-lv-exam]").forEach(b=>b.onclick=()=>{EX={lvl:b.dataset.lvExam,ids:drawExam(b.dataset.lvExam),i:0,res:{},reveal:false,t0:Date.now()};startTimer();renderExamQ();});
+}
+let TIMER=null;
+function startTimer(){stopTimer();TIMER=setInterval(()=>{const el=$("ex-time");if(el&&EX)el.textContent=clock();},1000);}
+function stopTimer(){if(TIMER)clearInterval(TIMER);TIMER=null;}
+function clock(){const s=Math.floor((Date.now()-EX.t0)/1000);return `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")} / 45:00`;}
+function renderExamQ(){
+  const q=BY[EX.ids[EX.i]],n=EX.ids.length;
+  if(!EX.reveal)markSeen(q.id);
+  $("exam").innerHTML=`<div class="examhead"><span>${LVS[EX.lvl]} · question ${EX.i+1} / ${n}</span><span id="ex-time">${clock()}</span></div>
+  <div class="progress" aria-hidden="true"><i style="width:${EX.i/n*100}%"></i></div>
+  <article class="card">${badges(q)}<p class="theme">${esc(DATA.themes[q.theme])}</p><p class="q">${esc(q.question)}</p>
+   ${EX.reveal?answersHTML(q)+`<p style="margin:0 0 8px;font-weight:600">Avais-tu la bonne réponse ?</p><div class="row"><button class="btn ok grow" data-res="ok">✓ Je savais</button><button class="btn ko grow" data-res="ko">✗ Je ne savais pas</button></div>`
+   :`<button class="btn primary" id="ex-reveal" style="width:100%">Révéler la réponse</button>`}</article>
+  <div class="row" style="justify-content:space-between"><button class="btn small" id="ex-quit">Abandonner</button><button class="btn small" id="ex-end"${Object.keys(EX.res).length?"":" disabled"}>Terminer maintenant</button></div>`;
+  if(!EX.reveal)$("ex-reveal").onclick=()=>{EX.reveal=true;renderExamQ();};
+  $("exam").querySelectorAll("[data-res]").forEach(b=>b.onclick=()=>{EX.res[q.id]=b.dataset.res;setResult(q.id,b.dataset.res);EX.reveal=false;
+    if(++EX.i>=n)renderResults();else renderExamQ();scrollTo({top:0});});
+  $("ex-quit").onclick=()=>{if(confirm("Abandonner cet examen blanc ?"))renderExamStart();};
+  $("ex-end").onclick=()=>{if(confirm("Terminer maintenant ? Les questions sans réponse comptent comme fausses."))renderResults();};
+}
+function renderResults(){
+  stopTimer();
+  const ids=EX.ids,ok=ids.filter(id=>EX.res[id]==="ok"),ko=ids.filter(id=>EX.res[id]!=="ok");
+  const pass=ok.length>=PASS,dur=Math.round((Date.now()-EX.t0)/60000);
+  const themes=Object.keys(DATA.themes).map(t=>{const a=ids.filter(id=>BY[id].theme===t);return {t,n:a.length,ok:a.filter(id=>EX.res[id]==="ok").length};}).filter(x=>x.n);
+  const hist=store.get("examens",[]);hist.unshift({d:Date.now(),lvl:EX.lvl,s:ok.length});store.set("examens",hist.slice(0,20));
+  $("exam").innerHTML=`<p class="theme" style="text-transform:uppercase;letter-spacing:.04em">Résultat · ${DATA.niveaux[EX.lvl]} · ${dur} min</p>
+  <div class="card"><div class="score">${ok.length} / ${ids.length}</div>
+   <p class="verdict ${pass?"pass":"fail"}">${pass?"Réussi : au moins 32 bonnes réponses":`Pas encore : il manque ${PASS-ok.length} bonne${PASS-ok.length>1?"s":""} réponse${PASS-ok.length>1?"s":""}`}</p>
+   <div class="meter" role="img" aria-label="${Math.round(ok.length/ids.length*100)} % de bonnes réponses, seuil 80 %"><i style="width:${ok.length/ids.length*100}%"></i><span class="seuil" style="left:80%"><span>seuil 32</span></span></div>
+   <table class="themes">${themes.map(x=>`<tr><td>${esc(DATA.themes[x.t])}</td><td>${x.ok} / ${x.n}</td></tr>`).join("")}</table>
+   ${hist.length>1?`<p class="note" style="margin:10px 0 0">Derniers examens : ${hist.slice(0,6).map(h=>`${LVS[h.lvl]} ${h.s}/40`).join(" · ")}</p>`:""}</div>
+  <div class="row" style="margin:0 0 14px"><button class="btn primary grow" id="again">Nouvel examen</button>${ko.length?`<button class="btn grow" id="rev-ko">Réviser les ${ko.length} erreurs</button>`:""}</div>
+  <h2>À revoir (${ko.length})</h2>
+  <div class="list">${ko.length?ko.map(id=>itemHTML(BY[id],"ko",EX.res[id]?"✗":"–")).join(""):`<p class="note">Aucune erreur.</p>`}</div>
+  <h2 style="margin-top:18px">Sues (${ok.length})</h2>
+  <div class="list">${ok.length?ok.map(id=>itemHTML(BY[id],"ok","✓")).join(""):`<p class="note">Aucune pour l'instant.</p>`}</div>`;
+  $("again").onclick=renderExamStart;
+  const r=$("rev-ko");if(r)r.onclick=()=>{DECK=shuffle(ko);POS=0;REVEAL=false;showTab("reviser");renderCard();};
+  scrollTo({top:0});
+}
+
+/* ---------- Sources ---------- */
+function renderSources(){
+  const c=l=>Q.filter(q=>q.niveaux.includes(l)).length,multi=Q.filter(q=>q.niveaux.length>1).length;
+  $("sources").innerHTML=`<h2>Sources et méthode</h2>
+  <p>${Q.length} questions différentes : ${c("csp")} de la liste CSP, ${c("cr")} de la liste CR et ${c("nat")} de la liste Naturalisation. ${multi} figurent dans plusieurs listes et portent plusieurs badges.</p>
+  <h3>Questions : listes officielles</h3>
+  <ul><li><span class="badge b-csp">CSP</span> <a href="${DATA.sources_officielles.csp}" target="_blank" rel="noopener">carte de séjour pluriannuelle</a> (formation-civique.interieur.gouv.fr)</li>
+  <li><span class="badge b-cr">CR</span> <a href="${DATA.sources_officielles.cr}" target="_blank" rel="noopener">carte de résident</a> (formation-civique.interieur.gouv.fr)</li>
+  <li><span class="badge b-nat">Naturalisation</span> <a href="${DATA.sources_officielles.nat}" target="_blank" rel="noopener">nationalité française</a> (immigration.interieur.gouv.fr, PDF du 12/12/2025)</li></ul>
+  <p>Les mises en situation (12 questions sur 40 à l'examen) ne sont pas publiées : elles ne figurent pas ici.</p>
+  <h3>Réponses : non officielles</h3>
+  <p>${esc(DATA.avertissement_reponses)} Les sources : jeux « Examen civique – CSP » et « – CR » (compte admin-civique) et jeux de leqcmcivique.fr (CR, naturalisation). Quand plusieurs fichiers répondent à la même question, leurs formulations sont réunies.</p>
+  <h3>En savoir plus : glossaire</h3>
+  <p>Les définitions du volet « En savoir plus » viennent du <a href="${DATA.glossaire_source.page}" target="_blank" rel="noopener">glossaire des notions civiques</a> de ${esc(DATA.glossaire_source.producteur)} (${esc(DATA.glossaire_source.licence)}). Ce n'est pas une source du ministère.</p>
+  <h3>Pour réviser le fond</h3>
+  <p>Les <a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener">fiches par thématique</a> du site officiel de la formation civique.</p>`;
+}
+
+/* ---------- Onglets ---------- */
+const TABS=["reviser","examen","vues","sources"];
+function showTab(t){if(!TABS.includes(t))t="reviser";
+  TABS.forEach(x=>{$("tab-"+x).hidden=x!==t;document.querySelector(`[data-tab="${x}"]`).setAttribute("aria-selected",x===t);});
+  if(t==="vues")renderVues();
+  if(location.hash.slice(1)!==t)history.replaceState(null,"","#"+t);
+}
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{showTab(b.dataset.tab);scrollTo({top:0});});
+addEventListener("hashchange",()=>showTab(location.hash.slice(1)));
+
+$("foot-version").textContent=`${Q.length} questions · données du ${DATA.version.split("-").reverse().join("/")}`;
+renderFilters();newDeck();renderExamStart();renderSources();showTab(location.hash.slice(1));
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Écarts relevés par build_data.py
+
+- [CSP] Question en double dans la liste officielle (gardée une fois) : « Pour qui l'école est elle obligatoire ? »
+- [NAT] Question en double dans la liste officielle (gardée une fois) : « Qui peut se présenter aux élections présidentielles ? »
+- [NAT] « Que dit l'article 1er de la Constitution française ? » est classée en « Droits et devoirs » ici, mais dans un autre thème ailleurs (premier thème gardé).
+- [CSP] admin-civique-csp.json n° 24 reformule la question officielle : « La liberté d'expression : » → officiel : « Quelle proposition est correcte ? La liberté d'expression : ». Intitulé officiel gardé.
+- [CSP] admin-civique-csp.json n° 78 reformule la question officielle : « Pour voter aux élections européennes en France, il faut : » → officiel : « Quelle condition est nécessaire pour voter aux élections européennes ? ». Intitulé officiel gardé.
+- [CSP] admin-civique-csp.json n° 85 : « Quel texte de 1789 a fixé les libertés en France ? » ne correspond à aucune question officielle de même sens ; réponse non reprise.
+- [CSP] admin-civique-csp.json n° 99 reformule la question officielle : « Est-ce légal d'être marié à plusieurs personnes en même temps ? » → officiel : « En France, est-ce légal d'être marié à plusieurs personnes en même temps ? ». Intitulé officiel gardé.
+- [CSP] admin-civique-csp.json n° 180 reformule la question officielle : « Dans quelle situation faut-il aller aux urgences ? » → officiel : « Dans quelles situations doit-on se rendre aux urgences de l'hôpital ? ». Intitulé officiel gardé.
+- [CR] leqcmcivique-cr.json n° 48 reformule la question officielle : « À la fin de son mandat, le Président de la République peut-il décider de rester au pouvoir sans élection ? » → officiel : « À la fin de son mandat, le président de la République peut-il décider de rester au pouvoir ? ». Intitulé officiel gardé.
+- [NAT] leqcmcivique-naturalisation.json n° 15 : « Que signifie le mot 'fraternité' dans la devise française ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [NAT] leqcmcivique-naturalisation.json n° 17 : « Quelle est la devise de l'Union européenne ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [NAT] leqcmcivique-naturalisation.json n° 21 : « Selon la Constitution, la France est une République... » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 25 : « Selon le principe de laïcité, que signifie la neutralité de l'Etat ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [NAT] leqcmcivique-naturalisation.json n° 80 : « Quel est le dernier Etat à avoir intégré l'Union Européenne en 2013 ? » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 86 : « Les citoyens de l'Union européenne peuvent-ils voter aux élections locales dans un autre Etat de l'Union ? » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 130 : « Qui peut être appelé à faire partie d'un jury d'assises en France ? » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 134 : « Quel est l'objectif des lois scolaires de la IIIe République ? » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 136 : « Pourquoi l'année 1958 est importante pour la France ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [NAT] leqcmcivique-naturalisation.json n° 138 : « Simone Veil est une figure importante de l'histoire française. Elle a notamment : » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 148 : « Qui a rendu l'école gratuite, laïque et obligatoire ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [NAT] leqcmcivique-naturalisation.json n° 167 : « Quelle oeuvre a été écrite par Victor Hugo ? » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 180 : « Quelle chaîne de montagne est située entre la France et l'Espagne ? » absente de la liste officielle ; écartée.
+- [NAT] leqcmcivique-naturalisation.json n° 202 : « Quelle mer se situe entre la France et l'Angleterre ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [NAT] leqcmcivique-naturalisation.json n° 230 : « Qu'est-ce que le principe de confidentialité dans le domaine de la santé ? » absente de la liste officielle NAT (elle figure dans une autre liste) ; ses réponses sont ajoutées, sans badge NAT.
+- [CSP] Aucune réponse proposée dans les fichiers pour : « Comment s'appelle le texte qui énonce les droits et devoirs des personnes résidant en France ? »
