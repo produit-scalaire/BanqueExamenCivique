@@ -58,7 +58,7 @@ Liste complète générée : [`source/ecarts.md`](source/ecarts.md).
 
 **Naturalisation (`leqcmcivique-naturalisation.json`, 258 questions) :**
 - Le PDF officiel compte 244 lignes. « Qui peut se présenter aux élections présidentielles ? » y figure deux fois, et une cellule ne contient que « ? » (page 9).
-- 15 questions du JSON ne figurent pas dans la liste officielle de naturalisation. 7 sont écartées, car elles ne sont dans aucune liste officielle (par ex. « Quelle œuvre a été écrite par Victor Hugo ? », « Simone Veil … »). 8 figurent dans les listes CSP ou CR : leurs réponses sont ajoutées à ces questions, sans badge Naturalisation.
+- 15 questions du JSON ne figurent pas dans la liste officielle de naturalisation. 8 sont écartées, car elles ne sont dans aucune liste officielle (par ex. « Quelle oeuvre a été écrite par Victor Hugo ? », « Simone Veil … »). 7 figurent dans les listes CSP ou CR : leurs réponses sont ajoutées à ces questions, sans badge Naturalisation.
 - « Que dit l'article 1er de la Constitution française ? » est classée en « Droits et devoirs » dans la liste de naturalisation, mais dans un autre thème ailleurs ; le premier thème est gardé.
 
 ## Présentation
