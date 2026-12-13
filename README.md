@@ -44,6 +44,11 @@ Quand plusieurs fichiers répondent à la même question, leurs formulations son
 ### Choix du QCM : non publiés
 À l'examen, chaque question est un QCM à 4 choix. Ni les listes officielles ni les fichiers de réponses ne publient ces choix (les fichiers ne donnent que les bonnes réponses). 155 questions n'ont pas de sens complet sans eux (« Parmi ces pays, lequel… », « La peine de mort est : ») ; elles sont repérées par mots-clés dans `build_data.py` et portent la mention « QCM à l'examen ». Aucun choix n'est inventé.
 
+### Difficulté : estimée
+Aucune source ne publie de niveau de difficulté par question : ni les listes du ministère, ni les jeux de réponses de data.gouv.fr (PrépaCivique, LeTestCivique, Coq Civique, leqcmcivique, admin-civique vérifiés en décembre 2026). Le champ `difficulte` est donc une estimation, affichée « (estimé) » dans la page : **facile** si la question figure dans la liste CSP, **moyen** si elle figure dans la liste CR mais pas CSP, **difficile** si elle n'est que dans la liste naturalisation (190 / 176 / 150). Elle sert aussi de filtre dans Réviser et Déjà vues.
+
+Le livre payant de France Accueil (« 300 QCM corrigés ») n'a pas d'extrait gratuit et n'indique pas de difficulté ; ses choix et explications sont protégés et ne sont pas repris. 242 de ses 300 intitulés viennent des listes officielles, déjà présentes ici.
+
 ### Contexte officiel (volet « Pour comprendre »)
 `contexte-officiel.json` : pour chaque question, affiché après la réponse.
 - **Fiche officielle** de [formation-civique.interieur.gouv.fr](https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/), choisie dans le thème qui porte la même étiquette que la question quand une fiche de ce thème convient. Les mentions légales de ce site interdisent la reproduction sans accord : la fiche est **seulement citée par un lien**, aucun texte n'en est repris.

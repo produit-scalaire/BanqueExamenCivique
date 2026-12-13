@@ -53,6 +53,9 @@ label.check input{width:20px;height:20px;accent-color:var(--bleu)}
 .badge{font-size:.72rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;padding:2px 8px;border-radius:4px}
 .b-csp{background:var(--csp);color:var(--csp-ink)}.b-cr{background:var(--cr);color:var(--cr-ink)}.b-nat{background:var(--nat);color:var(--nat-ink)}
 .dot.b-csp{background:var(--csp)}.dot.b-cr{background:var(--cr)}.dot.b-nat{background:var(--nat)}
+.badge.diff{background:none;color:var(--muted);border:1px solid var(--line);padding:1px 7px;cursor:help;white-space:nowrap}
+.badge.diff i{font-style:normal;letter-spacing:1px}
+.badge.diff small{font-size:inherit;font-weight:400;text-transform:none}
 .theme{font-size:.8rem;color:var(--muted);margin:0 0 6px}
 .q{font-size:1.18rem;font-weight:700;line-height:1.4;margin:0 0 14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 16px;border:1px solid var(--bleu);background:var(--card);color:var(--bleu);font-weight:600;cursor:pointer;border-radius:0;font-size:.95rem}
@@ -166,6 +169,7 @@ footer ul{padding-left:18px;margin:6px 0}
 const DATA=JSON.parse(document.getElementById("data").textContent);
 const Q=DATA.questions, BY=Object.fromEntries(Q.map(q=>[q.id,q]));
 const LV=["csp","cr","nat"], LVS={csp:"CSP",cr:"CR",nat:"Naturalisation"};
+const DF=["facile","moyen","difficile"], DFI={facile:"●○○",moyen:"●●○",difficile:"●●●"};
 const PASS=32, N_EXAM=40;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
@@ -177,13 +181,14 @@ const store={
   set(k,v){try{localStorage.setItem("ec-"+k,JSON.stringify(v));}catch(_){}}
 };
 let SEEN=store.get("vues",{});            // id -> {n: nombre d'affichages, t: date, r: dernier résultat d'examen "ok"|"ko"}
-let PREF=Object.assign({niveaux:["csp","cr","nat"],theme:"",nouvelles:false},store.get("prefs",{}));
+let PREF=Object.assign({niveaux:["csp","cr","nat"],difficultes:["facile","moyen","difficile"],theme:"",nouvelles:false},store.get("prefs",{}));
 function markSeen(id,res){const s=SEEN[id]||{n:0};s.n++;s.t=Date.now();if(res)s.r=res;SEEN[id]=s;store.set("vues",SEEN);}
 function setResult(id,res){const s=SEEN[id]||{n:1,t:Date.now()};s.r=res;SEEN[id]=s;store.set("vues",SEEN);}
 
 /* ---------- Rendu commun ---------- */
 const qcmHTML=q=>q.qcm?`<p class="qcm">QCM à l'examen : 4 choix sont proposés, mais ils ne sont pas publiés (ni par le ministère, ni dans les jeux de réponses). Réponds librement, puis compare.</p>`:"";
-const badges=q=>`<div class="badges">${q.niveaux.map(l=>`<span class="badge b-${l}">${LVS[l]}</span>`).join("")}</div>`;
+const diffHTML=q=>`<span class="badge diff" title="${esc(DATA.difficulte_methode)}"><i aria-hidden="true">${DFI[q.difficulte]}</i> ${DATA.difficultes[q.difficulte]} <small>(estimé)</small></span>`;
+const badges=q=>`<div class="badges">${q.niveaux.map(l=>`<span class="badge b-${l}">${LVS[l]}</span>`).join("")}${diffHTML(q)}</div>`;
 function answersHTML(q){
   const items=q.reponses.flatMap(g=>g.liste);
   return `<div class="answers"><h3>Réponses proposées <span style="text-transform:none">(non officielles)</span></h3>${items.length?`<ul>${items.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:`<p class="none">Aucune réponse proposée dans les sources. Cherche-la dans les <a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener">fiches officielles par thématique</a>.</p>`}</div>`;
@@ -203,6 +208,7 @@ function moreHTML(q,open){
   const rep=q.reponses.map(g=>`<a href="${g.page}" target="_blank" rel="noopener">${esc(g.auteur)}</a>`).join(", ")||"aucune";
   return `<details class="more"${open?" open":""}><summary>Niveau, thème, source</summary><div class="in">
    <dl><dt>Niveau</dt><dd>${q.niveaux.map(l=>DATA.niveaux[l]).join(", ")}</dd>
+   <dt>Difficulté</dt><dd>${DATA.difficultes[q.difficulte]}, estimée. ${esc(DATA.difficulte_methode)}</dd>
    <dt>Thème</dt><dd><a href="${DATA.themes_url[q.theme]}" target="_blank" rel="noopener">${esc(DATA.themes[q.theme])}</a></dd>
    <dt>Question</dt><dd>${src}</dd>
    <dt>Réponses</dt><dd>${rep} (jeux de données tiers, Licence Ouverte)</dd></dl>
@@ -212,6 +218,7 @@ function moreHTML(q,open){
 /* ---------- Filtres (Réviser et Déjà vues partagent le niveau et le thème) ---------- */
 function filtersHTML(withNew){
   return `<div class="chips" role="group" aria-label="Niveaux">${LV.map(l=>`<button class="chip" data-lv="${l}" aria-pressed="${PREF.niveaux.includes(l)}"><span class="dot b-${l}"></span>${LVS[l]}</button>`).join("")}</div>
+  <div class="chips" role="group" aria-label="Difficulté (estimée)">${DF.map(d=>`<button class="chip" data-df="${d}" aria-pressed="${PREF.difficultes.includes(d)}">${DATA.difficultes[d]}</button>`).join("")}</div>
   <label class="sr" for="th-${withNew?"r":"v"}">Thème</label>
   <select id="th-${withNew?"r":"v"}" data-theme><option value="">Tous les thèmes</option>${Object.entries(DATA.themes).map(([k,v])=>`<option value="${k}"${PREF.theme===k?" selected":""}>${esc(v)}</option>`).join("")}</select>
   ${withNew?`<label class="check"><input type="checkbox" id="only-new"${PREF.nouvelles?" checked":""}> Seulement les nouvelles</label>`:""}`;
@@ -220,6 +227,9 @@ function bindFilters(el,onChange){
   el.querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{
     const l=b.dataset.lv;let n=PREF.niveaux.includes(l)?PREF.niveaux.filter(x=>x!==l):[...PREF.niveaux,l];
     if(!n.length)n=[l];PREF.niveaux=LV.filter(x=>n.includes(x));store.set("prefs",PREF);renderFilters();onChange();});
+  el.querySelectorAll("[data-df]").forEach(b=>b.onclick=()=>{
+    const d=b.dataset.df;let n=PREF.difficultes.includes(d)?PREF.difficultes.filter(x=>x!==d):[...PREF.difficultes,d];
+    if(!n.length)n=[d];PREF.difficultes=DF.filter(x=>n.includes(x));store.set("prefs",PREF);renderFilters();onChange();});
   el.querySelector("[data-theme]").onchange=e=>{PREF.theme=e.target.value;store.set("prefs",PREF);renderFilters();onChange();};
   const on=el.querySelector("#only-new");if(on)on.onchange=e=>{PREF.nouvelles=e.target.checked;store.set("prefs",PREF);onChange();};
 }
@@ -227,7 +237,7 @@ function renderFilters(){
   $("f-reviser").innerHTML=filtersHTML(true);bindFilters($("f-reviser"),newDeck);
   $("f-vues").innerHTML=filtersHTML(false);bindFilters($("f-vues"),renderVues);
 }
-const match=q=>q.niveaux.some(l=>PREF.niveaux.includes(l))&&(!PREF.theme||q.theme===PREF.theme);
+const match=q=>q.niveaux.some(l=>PREF.niveaux.includes(l))&&PREF.difficultes.includes(q.difficulte)&&(!PREF.theme||q.theme===PREF.theme);
 
 /* ---------- Mode révision ---------- */
 let DECK=[],POS=0,REVEAL=false;
@@ -338,6 +348,8 @@ function renderSources(){
   <li><span class="badge b-nat">Naturalisation</span> <a href="${DATA.sources_officielles.nat}" target="_blank" rel="noopener">nationalité française</a> (immigration.interieur.gouv.fr, PDF du 12/12/2025)</li></ul>
   <p>Les mises en situation (12 questions sur 40 à l'examen) ne sont pas publiées : elles ne figurent pas ici.</p>
   <p>À l'examen, chaque question est un QCM à 4 choix. Ces choix ne sont publiés nulle part (ni dans les listes officielles, ni dans les jeux de réponses). ${Q.filter(q=>q.qcm).length} questions, comme « Parmi ces pays, lequel… » ou « La peine de mort est : », n'ont pas de sens complet sans eux : elles portent la mention « QCM à l'examen ». Aucun choix n'a été inventé.</p>
+  <h3>Difficulté : estimation</h3>
+  <p>${esc(DATA.difficulte_methode)} Répartition : ${DF.map(d=>`${Q.filter(q=>q.difficulte===d).length} ${DATA.difficultes[d].toLowerCase()}`).join(", ")}. Le badge <span class="badge diff"><i aria-hidden="true">●○○</i> Facile <small>(estimé)</small></span> porte cette mention partout où il apparaît.</p>
   <h3>Réponses : non officielles</h3>
   <p>${esc(DATA.avertissement_reponses)} Les sources : jeux « Examen civique – CSP » et « – CR » (compte admin-civique) et jeux de leqcmcivique.fr (CR, naturalisation). Quand plusieurs fichiers répondent à la même question, leurs formulations sont réunies.</p>
   <h3>Pour comprendre : contexte officiel</h3>

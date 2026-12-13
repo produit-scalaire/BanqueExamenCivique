@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11",
+ "version": "2026-12-13",
  "themes": {
   "principes": "Principes et valeurs de la République",
   "institutions": "Système institutionnel et politique",
@@ -29,6 +29,12 @@
   "nom": "Licence Ouverte / Etalab 2.0",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
+ "difficultes": {
+  "facile": "Facile",
+  "moyen": "Moyen",
+  "difficile": "Difficile"
+ },
+ "difficulte_methode": "Estimation, pas une donnée officielle : aucune source ne publie de niveau de difficulté par question. Facile = la question figure dans la liste CSP ; moyen = dans la liste CR mais pas CSP ; difficile = seulement dans la liste naturalisation.",
  "questions": [
   {
    "id": "q2f14e49",
@@ -70,7 +76,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q43d99c8",
@@ -115,7 +122,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qec04381",
@@ -149,7 +157,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q87c6393",
@@ -191,7 +200,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q0936018",
@@ -242,7 +252,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qfe125f7",
@@ -275,7 +286,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q922c94a",
@@ -317,7 +329,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q3b50203",
@@ -369,7 +382,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qfe45be3",
@@ -415,7 +429,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q4bc1377",
@@ -464,7 +479,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q05b94e8",
@@ -516,7 +532,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q56909ef",
@@ -551,7 +568,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q202e750",
@@ -586,7 +604,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q259bcb5",
@@ -639,7 +658,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q711942e",
@@ -672,7 +692,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q7f7be59",
@@ -715,7 +736,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q78a9dc5",
@@ -757,7 +779,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf2cd61c",
@@ -799,7 +822,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qa1520f9",
@@ -841,7 +865,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc906c86",
@@ -889,7 +914,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q5128a83",
@@ -922,7 +948,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q2aa5510",
@@ -963,7 +990,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q23f49f5",
@@ -1005,7 +1033,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q93c94bb",
@@ -1049,7 +1078,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qba9320a",
@@ -1091,7 +1121,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc2d992d",
@@ -1141,7 +1172,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q139bbe8",
@@ -1174,7 +1206,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q350b1ee",
@@ -1216,7 +1249,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q99dfc56",
@@ -1260,7 +1294,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q0d7dcfa",
@@ -1302,7 +1337,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qe7d876c",
@@ -1356,7 +1392,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf30e1b3",
@@ -1400,7 +1437,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1f72f48",
@@ -1451,7 +1489,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qa2aab75",
@@ -1510,7 +1549,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q58c6876",
@@ -1567,7 +1607,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q30af738",
@@ -1601,7 +1642,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf53c438",
@@ -1653,7 +1695,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q4995c4b",
@@ -1701,7 +1744,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1c887db",
@@ -1752,7 +1796,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q1a07470",
@@ -1794,7 +1839,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q685c5e3",
@@ -1836,7 +1882,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q9cfa1a9",
@@ -1883,7 +1930,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb13aa73",
@@ -1917,7 +1965,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc1b6371",
@@ -1961,7 +2010,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb74a599",
@@ -1995,7 +2045,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q16bf669",
@@ -2038,7 +2089,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q08cf211",
@@ -2090,7 +2142,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q7f1c439",
@@ -2138,7 +2191,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qdc40267",
@@ -2186,7 +2240,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qd9151d4",
@@ -2219,7 +2274,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q508a3ca",
@@ -2268,7 +2324,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qeefbe3e",
@@ -2310,7 +2367,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q17e3631",
@@ -2352,7 +2410,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q3d39850",
@@ -2394,7 +2453,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc0b97de",
@@ -2436,7 +2496,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc70340a",
@@ -2484,7 +2545,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qa8dbe58",
@@ -2528,7 +2590,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q45b0ce3",
@@ -2586,7 +2649,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q320c848",
@@ -2635,7 +2699,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q832076e",
@@ -2678,7 +2743,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1178dce",
@@ -2712,7 +2778,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qdf7de1b",
@@ -2755,7 +2822,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q8f56eb1",
@@ -2811,7 +2879,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qde234ff",
@@ -2854,7 +2923,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe34fbea",
@@ -2911,7 +2981,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q4f634a0",
@@ -2953,7 +3024,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe553d8f",
@@ -3009,7 +3081,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q48b8f9e",
@@ -3051,7 +3124,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q0066568",
@@ -3090,7 +3164,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb59b0ab",
@@ -3138,7 +3213,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q861bceb",
@@ -3188,7 +3264,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q2321b43",
@@ -3247,7 +3324,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe54995a",
@@ -3299,7 +3377,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q32ae3df",
@@ -3342,7 +3421,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe2256b8",
@@ -3393,7 +3473,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q3fcbfb2",
@@ -3441,7 +3522,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb9f3fbd",
@@ -3487,7 +3569,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q85cebd8",
@@ -3538,7 +3621,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q3f060c1",
@@ -3586,7 +3670,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf57ca23",
@@ -3639,7 +3724,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q6aa48f4",
@@ -3681,7 +3767,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qfe6a1a9",
@@ -3736,7 +3823,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qa938711",
@@ -3784,7 +3872,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb40a8ac",
@@ -3826,7 +3915,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q0bc3bda",
@@ -3851,7 +3941,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q9058197",
@@ -3886,7 +3977,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q612e0a8",
@@ -3928,7 +4020,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qed2b914",
@@ -3974,7 +4067,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q54aa7e0",
@@ -4017,7 +4111,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qb6608e8",
@@ -4075,7 +4170,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q4c5fb6b",
@@ -4118,7 +4214,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qc30f365",
@@ -4160,7 +4257,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q6c1790e",
@@ -4193,7 +4291,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qd1008e8",
@@ -4235,7 +4334,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q895e5c7",
@@ -4270,7 +4370,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q241f325",
@@ -4314,7 +4415,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qed3a9af",
@@ -4355,7 +4457,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q5d22334",
@@ -4399,7 +4502,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q0ca7bda",
@@ -4434,7 +4538,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qed64640",
@@ -4469,7 +4574,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1dcb264",
@@ -4513,7 +4619,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qf00a76a",
@@ -4557,7 +4664,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe8ccffd",
@@ -4592,7 +4700,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf790800",
@@ -4636,7 +4745,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q4b430ae",
@@ -4671,7 +4781,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe703a8b",
@@ -4706,7 +4817,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q89d6c0a",
@@ -4757,7 +4869,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf9a8c0e",
@@ -4801,7 +4914,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q7f567a2",
@@ -4834,7 +4948,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe4c93af",
@@ -4869,7 +4984,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q9ed0cd3",
@@ -4904,7 +5020,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q981c1bc",
@@ -4956,7 +5073,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q899681a",
@@ -5013,7 +5131,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc5bec26",
@@ -5052,7 +5171,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q09f851f",
@@ -5096,7 +5216,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1126984",
@@ -5134,7 +5255,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q5e7501a",
@@ -5167,7 +5289,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q796ca4e",
@@ -5216,7 +5339,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb1f09c1",
@@ -5253,7 +5377,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qa19b6bc",
@@ -5295,7 +5420,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q78ebcaf",
@@ -5334,7 +5460,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q89fda75",
@@ -5373,7 +5500,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qa6df271",
@@ -5415,7 +5543,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q6d83e6e",
@@ -5463,7 +5592,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q84aef5d",
@@ -5497,7 +5627,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q48bd586",
@@ -5539,7 +5670,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q6ef00ac",
@@ -5594,7 +5726,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q23b1af2",
@@ -5627,7 +5760,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qde40320",
@@ -5669,7 +5803,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q641776e",
@@ -5703,7 +5838,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qefc2607",
@@ -5745,7 +5881,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q8a30314",
@@ -5778,7 +5915,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q17b9541",
@@ -5829,7 +5967,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q0f20e17",
@@ -5865,7 +6004,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q06ef97e",
@@ -5903,7 +6043,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q34fffb2",
@@ -5936,7 +6077,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q09e13cb",
@@ -5969,7 +6111,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qf3cb2e1",
@@ -6002,7 +6145,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe58fcf1",
@@ -6036,7 +6180,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qbbee57c",
@@ -6087,7 +6232,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q421da09",
@@ -6126,7 +6272,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qd53389a",
@@ -6162,7 +6309,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qc776c35",
@@ -6195,7 +6343,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qa53b962",
@@ -6231,7 +6380,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q66dd32a",
@@ -6264,7 +6414,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1c96529",
@@ -6303,7 +6454,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q4b2364c",
@@ -6350,7 +6502,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q60f5f0f",
@@ -6397,7 +6550,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q547864d",
@@ -6443,7 +6597,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q234352d",
@@ -6490,7 +6645,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q8bf0eeb",
@@ -6538,7 +6694,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q6005574",
@@ -6585,7 +6742,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qd31faac",
@@ -6618,7 +6776,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q806ef45",
@@ -6651,7 +6810,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q7278630",
@@ -6686,7 +6846,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q5893275",
@@ -6721,7 +6882,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1b3b2e0",
@@ -6755,7 +6917,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qddeb538",
@@ -6791,7 +6954,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q4a5ecdb",
@@ -6824,7 +6988,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q3fe89cc",
@@ -6857,7 +7022,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q86a9a3b",
@@ -6896,7 +7062,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q88bce14",
@@ -6929,7 +7096,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q36f7f59",
@@ -6962,7 +7130,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q5bedd8e",
@@ -7005,7 +7174,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qced1a80",
@@ -7047,7 +7217,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qb265b03",
@@ -7080,7 +7251,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q864fa94",
@@ -7122,7 +7294,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q3c7ba68",
@@ -7179,7 +7352,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe48f16f",
@@ -7234,7 +7408,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q7f70576",
@@ -7282,7 +7457,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q888ca2a",
@@ -7326,7 +7502,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q220167c",
@@ -7376,7 +7553,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q9253e0e",
@@ -7422,7 +7600,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q00d1991",
@@ -7464,7 +7643,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q4a8e94a",
@@ -7520,7 +7700,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q5b09dfa",
@@ -7555,7 +7736,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q1dc02cb",
@@ -7605,7 +7787,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q4afc5c9",
@@ -7648,7 +7831,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qcab257c",
@@ -7692,7 +7876,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q2e16b35",
@@ -7736,7 +7921,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q5f99846",
@@ -7770,7 +7956,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qc868892",
@@ -7829,7 +8016,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qad2fdf9",
@@ -7885,7 +8073,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qfd3a770",
@@ -7933,7 +8122,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qd4245c8",
@@ -7977,7 +8167,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "qbb50522",
@@ -8020,7 +8211,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qcb148e2",
@@ -8062,7 +8254,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "qe3817bc",
@@ -8095,7 +8288,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "facile"
   },
   {
    "id": "q74337e3",
@@ -8130,7 +8324,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q9d42331",
@@ -8165,7 +8360,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "facile"
   },
   {
    "id": "q74df07b",
@@ -8208,7 +8404,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qda45289",
@@ -8259,7 +8456,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q25f484c",
@@ -8294,7 +8492,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qeae1ff7",
@@ -8336,7 +8535,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q08cacee",
@@ -8379,7 +8579,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q1d0f98d",
@@ -8412,7 +8613,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q3bc875e",
@@ -8451,7 +8653,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q9a861c6",
@@ -8505,7 +8708,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q2b8c376",
@@ -8556,7 +8760,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qdc5f725",
@@ -8598,7 +8803,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qd6b5e8f",
@@ -8640,7 +8846,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q013cc44",
@@ -8675,7 +8882,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q88b6636",
@@ -8719,7 +8927,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q8d9ae1f",
@@ -8771,7 +8980,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q2fef763",
@@ -8816,7 +9026,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qccb62d0",
@@ -8859,7 +9070,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb87b65f",
@@ -8919,7 +9131,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q431ac39",
@@ -8962,7 +9175,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9c9c076",
@@ -9012,7 +9226,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qa17a9da",
@@ -9054,7 +9269,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q11765e6",
@@ -9113,7 +9329,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q50866c9",
@@ -9147,7 +9364,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb097839",
@@ -9200,7 +9418,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qc2290b0",
@@ -9249,7 +9468,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9a1c925",
@@ -9291,7 +9511,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q86fb04b",
@@ -9335,7 +9556,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q253ca51",
@@ -9396,7 +9618,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q714421a",
@@ -9440,7 +9663,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q97ccf4c",
@@ -9491,7 +9715,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q8ff090b",
@@ -9532,7 +9757,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6dd35a3",
@@ -9580,7 +9806,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q0444f2d",
@@ -9633,7 +9860,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qf40fd5c",
@@ -9668,7 +9896,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qc85e0eb",
@@ -9711,7 +9940,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qf72aefb",
@@ -9744,7 +9974,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q798017c",
@@ -9795,7 +10026,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q031f22f",
@@ -9839,7 +10071,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q0d37d09",
@@ -9882,7 +10115,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qe75a1f5",
@@ -9933,7 +10167,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb7cb056",
@@ -9981,7 +10216,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q87ac090",
@@ -10025,7 +10261,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q36f43bc",
@@ -10077,7 +10314,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qfb4c3be",
@@ -10121,7 +10359,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q006b7e7",
@@ -10173,7 +10412,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qac06c19",
@@ -10208,7 +10448,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q7e7e40b",
@@ -10269,7 +10510,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qfdfa91d",
@@ -10328,7 +10570,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q3d642d0",
@@ -10370,7 +10613,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q8bd1d6e",
@@ -10412,7 +10656,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9b3adc7",
@@ -10473,7 +10718,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6e5337b",
@@ -10515,7 +10761,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qf99ea1f",
@@ -10559,7 +10806,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q4d9f4cd",
@@ -10610,7 +10858,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6b7dde6",
@@ -10643,7 +10892,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9e0aa0b",
@@ -10699,7 +10949,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q573765e",
@@ -10747,7 +10998,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q4274f8f",
@@ -10789,7 +11041,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qbe8c894",
@@ -10837,7 +11090,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q06153fe",
@@ -10896,7 +11150,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qced3a2c",
@@ -10938,7 +11193,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q25b259c",
@@ -10986,7 +11242,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qd9fb824",
@@ -11025,7 +11282,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q8dcf9ac",
@@ -11073,7 +11331,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6033ea2",
@@ -11114,7 +11373,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q22c0f74",
@@ -11168,7 +11428,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qa622017",
@@ -11212,7 +11473,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qebd4927",
@@ -11265,7 +11527,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q7d969d3",
@@ -11309,7 +11572,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qaf1a5be",
@@ -11361,7 +11625,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q0c9c12a",
@@ -11413,7 +11678,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qca5ee87",
@@ -11457,7 +11723,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q2aafcc5",
@@ -11509,7 +11776,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q4ff9cbf",
@@ -11560,7 +11828,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qf176f76",
@@ -11593,7 +11862,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qec01886",
@@ -11635,7 +11905,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q4fe92e5",
@@ -11677,7 +11948,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qec02f37",
@@ -11719,7 +11991,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q8a3e537",
@@ -11771,7 +12044,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q441b4f6",
@@ -11823,7 +12097,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6b0b71f",
@@ -11858,7 +12133,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb060c6d",
@@ -11901,7 +12177,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q4dcd9ca",
@@ -11943,7 +12220,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qb88d8e3",
@@ -11978,7 +12256,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q845a439",
@@ -12013,7 +12292,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qcee7d8a",
@@ -12057,7 +12337,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qc80f397",
@@ -12118,7 +12399,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9fe8f56",
@@ -12160,7 +12442,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q4a6ca08",
@@ -12202,7 +12485,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6dae326",
@@ -12246,7 +12530,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb7a1ed3",
@@ -12298,7 +12583,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qb5a5946",
@@ -12349,7 +12635,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qbdb6cd1",
@@ -12392,7 +12679,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qbf48b65",
@@ -12445,7 +12733,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qcb3cafc",
@@ -12488,7 +12777,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q5653e17",
@@ -12522,7 +12812,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qfe9c801",
@@ -12573,7 +12864,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qb5fa12b",
@@ -12606,7 +12898,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q20514d1",
@@ -12648,7 +12941,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qb8dc456",
@@ -12696,7 +12990,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q44cf28b",
@@ -12755,7 +13050,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q15ad6db",
@@ -12803,7 +13099,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb36a37d",
@@ -12845,7 +13142,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qba981d7",
@@ -12881,7 +13179,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q49d3dfc",
@@ -12929,7 +13228,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q29801d6",
@@ -12986,7 +13286,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q2a6242b",
@@ -13019,7 +13320,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q3f78360",
@@ -13052,7 +13354,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qe59de47",
@@ -13099,7 +13402,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q57036bd",
@@ -13156,7 +13460,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qb3ee138",
@@ -13199,7 +13504,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q3d50498",
@@ -13232,7 +13538,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q858a048",
@@ -13274,7 +13581,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q1947b6f",
@@ -13307,7 +13615,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q54b1bcb",
@@ -13341,7 +13650,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q3662c9e",
@@ -13384,7 +13694,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q38ff984",
@@ -13428,7 +13739,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q0e55822",
@@ -13470,7 +13782,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qc91529b",
@@ -13510,7 +13823,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qc20232f",
@@ -13553,7 +13867,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q7ed48eb",
@@ -13586,7 +13901,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qd3c0974",
@@ -13644,7 +13960,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q49ccd55",
@@ -13677,7 +13994,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qba64036",
@@ -13711,7 +14029,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q423c27c",
@@ -13757,7 +14076,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q7dba346",
@@ -13796,7 +14116,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q361c928",
@@ -13844,7 +14165,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qfa83418",
@@ -13879,7 +14201,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qf33c659",
@@ -13914,7 +14237,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q1a39ef8",
@@ -13947,7 +14271,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qd9af3fe",
@@ -13982,7 +14307,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q1c1d62c",
@@ -14015,7 +14341,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q934f37e",
@@ -14072,7 +14399,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q9f601b2",
@@ -14109,7 +14437,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qff9a4aa",
@@ -14150,7 +14479,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q22b69ce",
@@ -14190,7 +14520,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qd1917ee",
@@ -14239,7 +14570,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q08b529b",
@@ -14289,7 +14621,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q0c01613",
@@ -14337,7 +14670,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q438838a",
@@ -14383,7 +14717,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9cb5417",
@@ -14416,7 +14751,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qb70c0ee",
@@ -14449,7 +14785,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qf545acc",
@@ -14492,7 +14829,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qea5b582",
@@ -14528,7 +14866,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9d93f3b",
@@ -14574,7 +14913,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6d20757",
@@ -14627,7 +14967,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q8112608",
@@ -14669,7 +15010,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qa4e6c6b",
@@ -14711,7 +15053,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q04fe841",
@@ -14759,7 +15102,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q9d3f53e",
@@ -14807,7 +15151,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q81f4bdd",
@@ -14855,7 +15200,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q2c67be0",
@@ -14897,7 +15243,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qbda7c44",
@@ -14941,7 +15288,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q039fbb4",
@@ -14976,7 +15324,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q719f69d",
@@ -15032,7 +15381,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qf22d0c6",
@@ -15083,7 +15433,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q55f3ea7",
@@ -15137,7 +15488,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q84d9890",
@@ -15184,7 +15536,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qb821f58",
@@ -15243,7 +15596,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q3b75dbc",
@@ -15301,7 +15655,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q63f738d",
@@ -15350,7 +15705,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qbba84fa",
@@ -15399,7 +15755,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q9cb1ddd",
@@ -15434,7 +15791,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qe6eb64f",
@@ -15486,7 +15844,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q3a9579e",
@@ -15537,7 +15896,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qe2aac39",
@@ -15588,7 +15948,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q5f9499b",
@@ -15630,7 +15991,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q7639916",
@@ -15674,7 +16036,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q027bfb5",
@@ -15717,7 +16080,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q4f7df07",
@@ -15758,7 +16122,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q592ee2d",
@@ -15806,7 +16171,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "qcad06c1",
@@ -15848,7 +16214,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6d5102f",
@@ -15890,7 +16257,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q6923fe3",
@@ -15942,7 +16310,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "qd4330f2",
@@ -15997,7 +16366,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q0af8b20",
@@ -16030,7 +16400,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "moyen"
   },
   {
    "id": "q6a9e234",
@@ -16072,7 +16443,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "moyen"
   },
   {
    "id": "q865c4cc",
@@ -16106,7 +16478,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q8c30fd3",
@@ -16148,7 +16521,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q3f33abe",
@@ -16190,7 +16564,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qa66b90e",
@@ -16233,7 +16608,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q9195868",
@@ -16277,7 +16653,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qde0854b",
@@ -16319,7 +16696,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q19013f6",
@@ -16367,7 +16745,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qe7cc80e",
@@ -16409,7 +16788,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qa75cda9",
@@ -16451,7 +16831,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qd601319",
@@ -16495,7 +16876,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qb7827bc",
@@ -16528,7 +16910,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qca19de6",
@@ -16561,7 +16944,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q437564b",
@@ -16605,7 +16989,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q9a7858d",
@@ -16649,7 +17034,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qf3839d5",
@@ -16684,7 +17070,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q0487d39",
@@ -16728,7 +17115,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q488a722",
@@ -16770,7 +17158,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q8971da4",
@@ -16804,7 +17193,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qbe6e742",
@@ -16837,7 +17227,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qcdc3bdc",
@@ -16879,7 +17270,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qb470018",
@@ -16924,7 +17316,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qed50e1a",
@@ -16959,7 +17352,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q04a42a4",
@@ -17003,7 +17397,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q0f195d5",
@@ -17045,7 +17440,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q81c4aac",
@@ -17087,7 +17483,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q8031183",
@@ -17121,7 +17518,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qe39806f",
@@ -17163,7 +17561,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q52b9265",
@@ -17206,7 +17605,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q73c71bb",
@@ -17249,7 +17649,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q4f0ebca",
@@ -17293,7 +17694,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qcd0b069",
@@ -17341,7 +17743,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qfcdfd98",
@@ -17385,7 +17788,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q6aaf6fd",
@@ -17418,7 +17822,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q405f9bf",
@@ -17460,7 +17865,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q75944e5",
@@ -17504,7 +17910,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q37a7802",
@@ -17546,7 +17953,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q15e70de",
@@ -17579,7 +17987,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q1f2501b",
@@ -17621,7 +18030,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q342e778",
@@ -17663,7 +18073,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q49a393f",
@@ -17705,7 +18116,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qf2dcb67",
@@ -17749,7 +18161,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q0afd923",
@@ -17782,7 +18195,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q5f1aed4",
@@ -17824,7 +18238,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qa428585",
@@ -17866,7 +18281,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qe9eb551",
@@ -17908,7 +18324,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qb4edf4f",
@@ -17951,7 +18368,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q4c3fc98",
@@ -17993,7 +18411,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q65829a8",
@@ -18036,7 +18455,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qd573e1e",
@@ -18071,7 +18491,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qf8086c3",
@@ -18113,7 +18534,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qd3ff60b",
@@ -18155,7 +18577,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qf96a69f",
@@ -18197,7 +18620,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qb390676",
@@ -18239,7 +18663,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qec17494",
@@ -18281,7 +18706,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q4ef62a7",
@@ -18325,7 +18751,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q848ed55",
@@ -18370,7 +18797,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qe836bfa",
@@ -18413,7 +18841,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q64e8507",
@@ -18458,7 +18887,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q228dd6a",
@@ -18493,7 +18923,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q053b4a8",
@@ -18537,7 +18968,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qefa286a",
@@ -18579,7 +19011,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q2873bd8",
@@ -18621,7 +19054,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qc78662c",
@@ -18654,7 +19088,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q6348e73",
@@ -18699,7 +19134,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qc3890c1",
@@ -18735,7 +19171,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qd9c7128",
@@ -18778,7 +19215,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qd93c6e5",
@@ -18811,7 +19249,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q8f2ac50",
@@ -18854,7 +19293,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qcfa237b",
@@ -18898,7 +19338,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q4d2af6d",
@@ -18942,7 +19383,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q2dc449c",
@@ -18975,7 +19417,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q31ec311",
@@ -19017,7 +19460,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q9bd2dc1",
@@ -19059,7 +19503,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q817c3b5",
@@ -19102,7 +19547,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qc66df11",
@@ -19144,7 +19590,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q80d5cb8",
@@ -19187,7 +19634,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q04360df",
@@ -19223,7 +19671,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q9c464f3",
@@ -19265,7 +19714,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q0eab3a8",
@@ -19309,7 +19759,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qc4ede5b",
@@ -19351,7 +19802,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qbb69a44",
@@ -19386,7 +19838,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q23f261d",
@@ -19421,7 +19874,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q90cf2f9",
@@ -19456,7 +19910,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qda9fb67",
@@ -19498,7 +19953,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qa5448dd",
@@ -19531,7 +19987,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qc7ac5f7",
@@ -19580,7 +20037,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qb2cea63",
@@ -19623,7 +20081,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qc8972ea",
@@ -19670,7 +20129,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qdece202",
@@ -19703,7 +20163,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qcf1b40c",
@@ -19745,7 +20206,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q5085bd9",
@@ -19787,7 +20249,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q8d389ab",
@@ -19824,7 +20287,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q3d46dac",
@@ -19866,7 +20330,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q9881e60",
@@ -19899,7 +20364,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qae0925d",
@@ -19943,7 +20409,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q10d8e9b",
@@ -19985,7 +20452,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qd348c52",
@@ -20027,7 +20495,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q3b4e69a",
@@ -20069,7 +20538,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qacd2e6b",
@@ -20111,7 +20581,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q5dea278",
@@ -20144,7 +20615,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qdeb71a4",
@@ -20177,7 +20649,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qe9968e1",
@@ -20212,7 +20685,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qeb0dec3",
@@ -20247,7 +20721,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q9bb67de",
@@ -20283,7 +20758,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qfcbc0bb",
@@ -20316,7 +20792,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q5603a0b",
@@ -20349,7 +20826,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q935814c",
@@ -20382,7 +20860,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q2c802ca",
@@ -20415,7 +20894,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q60d01b0",
@@ -20448,7 +20928,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q2525d60",
@@ -20481,7 +20962,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q07e5dc5",
@@ -20514,7 +20996,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qed61d5f",
@@ -20556,7 +21039,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qe05612c",
@@ -20589,7 +21073,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q4aba0a4",
@@ -20634,7 +21119,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q0ac38e9",
@@ -20667,7 +21153,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q19d9ae6",
@@ -20712,7 +21199,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qb6f0c07",
@@ -20761,7 +21249,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q14ccc14",
@@ -20794,7 +21283,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qfc370a1",
@@ -20828,7 +21318,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q13177b0",
@@ -20861,7 +21352,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q666972b",
@@ -20894,7 +21386,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qc1b7447",
@@ -20928,7 +21421,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q5856ab9",
@@ -20962,7 +21456,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q3225323",
@@ -21004,7 +21499,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qeba9e98",
@@ -21037,7 +21533,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q37b0752",
@@ -21070,7 +21567,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q95a0caa",
@@ -21103,7 +21601,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q98d8c31",
@@ -21136,7 +21635,8 @@
     },
     "extraits": []
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q2c78c15",
@@ -21181,7 +21681,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q015e908",
@@ -21223,7 +21724,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q5ff2dd5",
@@ -21266,7 +21768,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q3949f34",
@@ -21309,7 +21812,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qb845b23",
@@ -21351,7 +21855,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q740f8c0",
@@ -21393,7 +21898,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qbcb88a8",
@@ -21435,7 +21941,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qcbec443",
@@ -21468,7 +21975,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qb295c73",
@@ -21512,7 +22020,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q8905781",
@@ -21555,7 +22064,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q038a66e",
@@ -21598,7 +22108,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "qdee9d92",
@@ -21632,7 +22143,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q7e9be14",
@@ -21675,7 +22187,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q9f7f9a2",
@@ -21717,7 +22230,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q77dcefd",
@@ -21759,7 +22273,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q2c98853",
@@ -21801,7 +22316,8 @@
      }
     ]
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q0c1853c",
@@ -21834,7 +22350,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q3670187",
@@ -21879,7 +22396,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "qd860287",
@@ -21913,7 +22431,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q7eda6c3",
@@ -21957,7 +22476,8 @@
      }
     ]
    },
-   "qcm": true
+   "qcm": true,
+   "difficulte": "difficile"
   },
   {
    "id": "q59a6e9d",
@@ -21990,7 +22510,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   },
   {
    "id": "q4ca638f",
@@ -22023,7 +22544,8 @@
     },
     "extraits": []
    },
-   "qcm": false
+   "qcm": false,
+   "difficulte": "difficile"
   }
  ]
 }

@@ -145,6 +145,13 @@ QCM = re.compile(r"(:\s*$|proposition|parmi|lequel|laquelle|lesquels|lesquelles|
 for r in recs:
     r['qcm'] = bool(QCM.search(r['question']))
 
+# 5) Difficulté estimée. Aucune source (listes officielles, jeux data.gouv.fr) ne donne de niveau de difficulté par
+#    question : c'est une estimation, signalée comme telle dans la page. Règle : la liste officielle la plus accessible
+#    où figure la question (CSP → facile, CR → moyen, naturalisation seule → difficile).
+DIFF = {'csp': 'facile', 'cr': 'moyen', 'nat': 'difficile'}
+for r in recs:
+    r['difficulte'] = DIFF[next(l for l in ['csp', 'cr', 'nat'] if l in r['niveaux'])]
+
 out = {
     'version': datetime.date.today().isoformat(),
     'themes': {THEME_ID[T]: T for T in THEMES},
@@ -153,6 +160,10 @@ out = {
     'avertissement_reponses': "Les intitulés des questions sont ceux des listes officielles du ministère de l'Intérieur. Les réponses proposées ne sont pas officielles : elles viennent de jeux de données publiés sur data.gouv.fr par des tiers (Licence Ouverte 2.0).",
     'themes_url': THEME_URL,
     'contexte_licence': CTX['meta']['licence'],
+    'difficultes': {'facile': 'Facile', 'moyen': 'Moyen', 'difficile': 'Difficile'},
+    'difficulte_methode': "Estimation, pas une donnée officielle : aucune source ne publie de niveau de difficulté par question. "
+                          "Facile = la question figure dans la liste CSP ; moyen = dans la liste CR mais pas CSP ; "
+                          "difficile = seulement dans la liste naturalisation.",
     'questions': recs,
 }
 json.dump(out, open(os.path.join(ROOT, 'questions.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -160,4 +171,4 @@ open(os.path.join(HERE, 'ecarts.md'), 'w', encoding='utf-8').write('# Écarts re
 from collections import Counter
 print(len(recs), 'questions ;', {l: sum(l in r['niveaux'] for r in recs) for l in ['csp', 'cr', 'nat']},
       '; multi-niveaux :', Counter(len(r['niveaux']) for r in recs), '; sans réponse :', sum(not r['reponses'] for r in recs),
-      '; choix QCM signalés :', sum(r['qcm'] for r in recs), '; avec extrait officiel :', sum(bool(r['contexte']['extraits']) for r in recs), '; écarts :', len(ecarts))
+      '; choix QCM signalés :', sum(r['qcm'] for r in recs), '; avec extrait officiel :', sum(bool(r['contexte']['extraits']) for r in recs), '; difficulté estimée :', Counter(r['difficulte'] for r in recs), '; écarts :', len(ecarts))
