@@ -187,7 +187,7 @@ function setResult(id,res){const s=SEEN[id]||{n:1,t:Date.now()};s.r=res;SEEN[id]
 
 /* ---------- Rendu commun ---------- */
 const qcmHTML=q=>q.qcm?`<p class="qcm">QCM à l'examen : 4 choix sont proposés, mais ils ne sont pas publiés (ni par le ministère, ni dans les jeux de réponses). Réponds librement, puis compare.</p>`:"";
-const diffHTML=q=>`<span class="badge diff" title="${esc(DATA.difficulte_methode)}"><i aria-hidden="true">${DFI[q.difficulte]}</i> ${DATA.difficultes[q.difficulte]} <small>(estimé)</small></span>`;
+const diffHTML=q=>`<span class="badge diff" title="Difficulté estimée d'après le type de question : ${esc(q.difficulte_type)}"><i aria-hidden="true">${DFI[q.difficulte]}</i> ${DATA.difficultes[q.difficulte]} <small>(estimé)</small></span>`;
 const badges=q=>`<div class="badges">${q.niveaux.map(l=>`<span class="badge b-${l}">${LVS[l]}</span>`).join("")}${diffHTML(q)}</div>`;
 function answersHTML(q){
   const items=q.reponses.flatMap(g=>g.liste);
@@ -208,7 +208,7 @@ function moreHTML(q,open){
   const rep=q.reponses.map(g=>`<a href="${g.page}" target="_blank" rel="noopener">${esc(g.auteur)}</a>`).join(", ")||"aucune";
   return `<details class="more"${open?" open":""}><summary>Niveau, thème, source</summary><div class="in">
    <dl><dt>Niveau</dt><dd>${q.niveaux.map(l=>DATA.niveaux[l]).join(", ")}</dd>
-   <dt>Difficulté</dt><dd>${DATA.difficultes[q.difficulte]}, estimée. ${esc(DATA.difficulte_methode)}</dd>
+   <dt>Difficulté</dt><dd>${DATA.difficultes[q.difficulte]}, estimée d'après le type de question : ${esc(q.difficulte_type)}.</dd>
    <dt>Thème</dt><dd><a href="${DATA.themes_url[q.theme]}" target="_blank" rel="noopener">${esc(DATA.themes[q.theme])}</a></dd>
    <dt>Question</dt><dd>${src}</dd>
    <dt>Réponses</dt><dd>${rep} (jeux de données tiers, Licence Ouverte)</dd></dl>
@@ -349,7 +349,9 @@ function renderSources(){
   <p>Les mises en situation (12 questions sur 40 à l'examen) ne sont pas publiées : elles ne figurent pas ici.</p>
   <p>À l'examen, chaque question est un QCM à 4 choix. Ces choix ne sont publiés nulle part (ni dans les listes officielles, ni dans les jeux de réponses). ${Q.filter(q=>q.qcm).length} questions, comme « Parmi ces pays, lequel… » ou « La peine de mort est : », n'ont pas de sens complet sans eux : elles portent la mention « QCM à l'examen ». Aucun choix n'a été inventé.</p>
   <h3>Difficulté : estimation</h3>
-  <p>${esc(DATA.difficulte_methode)} Répartition : ${DF.map(d=>`${Q.filter(q=>q.difficulte===d).length} ${DATA.difficultes[d].toLowerCase()}`).join(", ")}. Le badge <span class="badge diff"><i aria-hidden="true">●○○</i> Facile <small>(estimé)</small></span> porte cette mention partout où il apparaît.</p>
+  <p>${esc(DATA.difficulte_methode)} Répartition : ${DF.map(d=>`${Q.filter(q=>q.difficulte===d).length} ${DATA.difficultes[d].toLowerCase()}`).join(", ")}.</p>
+  <ul>${DATA.difficulte_regles.filter((r,i,a)=>a.findIndex(x=>x.type===r.type)===i).map(r=>`<li><b>${DATA.difficultes[r.niveau]}</b> : ${esc(r.type)} (${Q.filter(q=>q.difficulte_type===r.type).length})</li>`).join("")}</ul>
+  <p>Les règles (mots-clés dans l'intitulé) sont dans <code>source/build_data.py</code>. Le badge <span class="badge diff"><i aria-hidden="true">●○○</i> Facile <small>(estimé)</small></span> porte cette mention partout où il apparaît.</p>
   <h3>Réponses : non officielles</h3>
   <p>${esc(DATA.avertissement_reponses)} Les sources : jeux « Examen civique – CSP » et « – CR » (compte admin-civique) et jeux de leqcmcivique.fr (CR, naturalisation). Quand plusieurs fichiers répondent à la même question, leurs formulations sont réunies.</p>
   <h3>Pour comprendre : contexte officiel</h3>

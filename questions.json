@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13",
+ "version": "2026-12-14",
  "themes": {
   "principes": "Principes et valeurs de la République",
   "institutions": "Système institutionnel et politique",
@@ -34,7 +34,57 @@
   "moyen": "Moyen",
   "difficile": "Difficile"
  },
- "difficulte_methode": "Estimation, pas une donnée officielle : aucune source ne publie de niveau de difficulté par question. Facile = la question figure dans la liste CSP ; moyen = dans la liste CR mais pas CSP ; difficile = seulement dans la liste naturalisation.",
+ "difficulte_methode": "Estimation, pas une donnée officielle : aucune source ne publie de niveau de difficulté par question. Le niveau dépend du type de fait demandé, reconnu automatiquement dans l'intitulé : facile pour un symbole connu ou une règle de bon sens, difficile pour une date précise, un chiffre, un texte juridique ou un nom peu connu, moyen pour le reste.",
+ "difficulte_regles": [
+  {
+   "niveau": "difficile",
+   "type": "date ou année précise"
+  },
+  {
+   "niveau": "difficile",
+   "type": "chiffre ou quantité"
+  },
+  {
+   "niveau": "difficile",
+   "type": "texte juridique ou article précis"
+  },
+  {
+   "niveau": "difficile",
+   "type": "règle administrative précise (délai, condition, institution spécialisée)"
+  },
+  {
+   "niveau": "difficile",
+   "type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
+  },
+  {
+   "niveau": "moyen",
+   "type": "symbole ou date historique à connaître en détail"
+  },
+  {
+   "niveau": "facile",
+   "type": "symbole ou fête nationale très connus"
+  },
+  {
+   "niveau": "facile",
+   "type": "valeur ou principe de base (liberté, égalité, démocratie)"
+  },
+  {
+   "niveau": "facile",
+   "type": "règle de vie ou bon sens"
+  },
+  {
+   "niveau": "facile",
+   "type": "vie quotidienne de base (école, santé, vote, travail)"
+  },
+  {
+   "niveau": "facile",
+   "type": "géographie ou culture de base"
+  },
+  {
+   "niveau": "moyen",
+   "type": "connaissance civique courante (institutions, droits, vie quotidienne)"
+  }
+ ],
  "questions": [
   {
    "id": "q2f14e49",
@@ -77,7 +127,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q43d99c8",
@@ -123,7 +174,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qec04381",
@@ -158,7 +210,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q87c6393",
@@ -201,7 +254,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q0936018",
@@ -253,7 +307,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qfe125f7",
@@ -287,7 +342,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q922c94a",
@@ -330,7 +386,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q3b50203",
@@ -383,7 +440,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "qfe45be3",
@@ -430,7 +488,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q4bc1377",
@@ -480,7 +539,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q05b94e8",
@@ -533,7 +593,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q56909ef",
@@ -569,7 +630,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q202e750",
@@ -605,7 +667,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q259bcb5",
@@ -659,7 +722,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q711942e",
@@ -693,7 +757,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q7f7be59",
@@ -737,7 +802,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q78a9dc5",
@@ -780,7 +846,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qf2cd61c",
@@ -823,7 +890,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qa1520f9",
@@ -866,7 +934,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qc906c86",
@@ -915,7 +984,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q5128a83",
@@ -949,7 +1019,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q2aa5510",
@@ -991,7 +1062,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q23f49f5",
@@ -1034,7 +1106,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q93c94bb",
@@ -1079,7 +1152,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "qba9320a",
@@ -1122,7 +1196,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qc2d992d",
@@ -1173,7 +1248,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q139bbe8",
@@ -1207,7 +1283,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q350b1ee",
@@ -1250,7 +1327,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q99dfc56",
@@ -1295,7 +1373,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q0d7dcfa",
@@ -1338,7 +1417,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "qe7d876c",
@@ -1393,7 +1473,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qf30e1b3",
@@ -1438,7 +1519,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1f72f48",
@@ -1490,7 +1572,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa2aab75",
@@ -1550,7 +1633,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q58c6876",
@@ -1608,7 +1692,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q30af738",
@@ -1643,7 +1728,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qf53c438",
@@ -1696,7 +1782,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q4995c4b",
@@ -1745,7 +1832,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1c887db",
@@ -1797,7 +1885,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1a07470",
@@ -1840,7 +1929,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q685c5e3",
@@ -1883,7 +1973,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q9cfa1a9",
@@ -1931,7 +2022,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qb13aa73",
@@ -1966,7 +2058,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qc1b6371",
@@ -2011,7 +2104,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb74a599",
@@ -2046,7 +2140,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q16bf669",
@@ -2090,7 +2185,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q08cf211",
@@ -2143,7 +2239,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q7f1c439",
@@ -2192,7 +2289,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qdc40267",
@@ -2241,7 +2339,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qd9151d4",
@@ -2275,7 +2374,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q508a3ca",
@@ -2325,7 +2425,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qeefbe3e",
@@ -2368,7 +2469,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q17e3631",
@@ -2411,7 +2513,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q3d39850",
@@ -2454,7 +2557,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc0b97de",
@@ -2497,7 +2601,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc70340a",
@@ -2546,7 +2651,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qa8dbe58",
@@ -2591,7 +2697,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q45b0ce3",
@@ -2650,7 +2757,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q320c848",
@@ -2700,7 +2808,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q832076e",
@@ -2744,7 +2853,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1178dce",
@@ -2779,7 +2889,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qdf7de1b",
@@ -2823,7 +2934,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8f56eb1",
@@ -2880,7 +2992,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qde234ff",
@@ -2924,7 +3037,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe34fbea",
@@ -2982,7 +3096,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q4f634a0",
@@ -3025,7 +3140,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe553d8f",
@@ -3082,7 +3198,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q48b8f9e",
@@ -3125,7 +3242,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0066568",
@@ -3165,7 +3283,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qb59b0ab",
@@ -3214,7 +3333,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q861bceb",
@@ -3265,7 +3385,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q2321b43",
@@ -3325,7 +3446,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qe54995a",
@@ -3378,7 +3500,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q32ae3df",
@@ -3422,7 +3545,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe2256b8",
@@ -3474,7 +3598,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q3fcbfb2",
@@ -3523,7 +3648,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qb9f3fbd",
@@ -3570,7 +3696,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q85cebd8",
@@ -3622,7 +3749,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3f060c1",
@@ -3671,7 +3799,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qf57ca23",
@@ -3725,7 +3854,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q6aa48f4",
@@ -3768,7 +3898,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qfe6a1a9",
@@ -3824,7 +3955,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa938711",
@@ -3873,7 +4005,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qb40a8ac",
@@ -3916,7 +4049,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0bc3bda",
@@ -3942,7 +4076,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9058197",
@@ -3978,7 +4113,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q612e0a8",
@@ -4021,7 +4157,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qed2b914",
@@ -4068,7 +4205,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q54aa7e0",
@@ -4112,7 +4250,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb6608e8",
@@ -4171,7 +4310,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q4c5fb6b",
@@ -4215,7 +4355,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc30f365",
@@ -4258,7 +4399,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q6c1790e",
@@ -4292,7 +4434,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qd1008e8",
@@ -4335,7 +4478,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q895e5c7",
@@ -4371,7 +4515,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q241f325",
@@ -4416,7 +4561,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qed3a9af",
@@ -4458,7 +4604,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5d22334",
@@ -4503,7 +4650,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0ca7bda",
@@ -4539,7 +4687,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qed64640",
@@ -4575,7 +4724,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q1dcb264",
@@ -4620,7 +4770,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qf00a76a",
@@ -4665,7 +4816,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe8ccffd",
@@ -4701,7 +4853,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qf790800",
@@ -4746,7 +4899,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4b430ae",
@@ -4782,7 +4936,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qe703a8b",
@@ -4818,7 +4973,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q89d6c0a",
@@ -4870,7 +5026,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qf9a8c0e",
@@ -4915,7 +5072,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q7f567a2",
@@ -4949,7 +5107,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qe4c93af",
@@ -4985,7 +5144,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q9ed0cd3",
@@ -5021,7 +5181,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q981c1bc",
@@ -5074,7 +5235,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q899681a",
@@ -5132,7 +5294,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qc5bec26",
@@ -5172,7 +5335,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q09f851f",
@@ -5217,7 +5381,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q1126984",
@@ -5256,7 +5421,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q5e7501a",
@@ -5290,7 +5456,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q796ca4e",
@@ -5340,7 +5507,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qb1f09c1",
@@ -5378,7 +5546,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa19b6bc",
@@ -5421,7 +5590,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q78ebcaf",
@@ -5461,7 +5631,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q89fda75",
@@ -5501,7 +5672,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qa6df271",
@@ -5544,7 +5716,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q6d83e6e",
@@ -5593,7 +5766,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q84aef5d",
@@ -5628,7 +5802,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q48bd586",
@@ -5671,7 +5846,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q6ef00ac",
@@ -5727,7 +5903,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q23b1af2",
@@ -5761,7 +5938,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qde40320",
@@ -5804,7 +5982,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q641776e",
@@ -5839,7 +6018,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qefc2607",
@@ -5882,7 +6062,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q8a30314",
@@ -5916,7 +6097,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q17b9541",
@@ -5968,7 +6150,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q0f20e17",
@@ -6005,7 +6188,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q06ef97e",
@@ -6044,7 +6228,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q34fffb2",
@@ -6078,7 +6263,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q09e13cb",
@@ -6112,7 +6298,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qf3cb2e1",
@@ -6146,7 +6333,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qe58fcf1",
@@ -6181,7 +6369,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qbbee57c",
@@ -6233,7 +6422,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q421da09",
@@ -6273,7 +6463,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qd53389a",
@@ -6310,7 +6501,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qc776c35",
@@ -6344,7 +6536,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qa53b962",
@@ -6381,7 +6574,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q66dd32a",
@@ -6415,7 +6609,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q1c96529",
@@ -6455,7 +6650,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4b2364c",
@@ -6503,7 +6699,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q60f5f0f",
@@ -6551,7 +6748,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q547864d",
@@ -6598,7 +6796,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q234352d",
@@ -6646,7 +6845,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8bf0eeb",
@@ -6695,7 +6895,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6005574",
@@ -6743,7 +6944,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qd31faac",
@@ -6777,7 +6979,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q806ef45",
@@ -6811,7 +7014,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q7278630",
@@ -6847,7 +7051,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q5893275",
@@ -6883,7 +7088,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q1b3b2e0",
@@ -6918,7 +7124,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qddeb538",
@@ -6955,7 +7162,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q4a5ecdb",
@@ -6989,7 +7197,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q3fe89cc",
@@ -7023,7 +7232,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q86a9a3b",
@@ -7063,7 +7273,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q88bce14",
@@ -7097,7 +7308,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q36f7f59",
@@ -7131,7 +7343,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5bedd8e",
@@ -7175,7 +7388,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qced1a80",
@@ -7218,7 +7432,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qb265b03",
@@ -7252,7 +7467,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q864fa94",
@@ -7295,7 +7511,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q3c7ba68",
@@ -7353,7 +7570,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe48f16f",
@@ -7409,7 +7627,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q7f70576",
@@ -7458,7 +7677,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q888ca2a",
@@ -7503,7 +7723,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q220167c",
@@ -7554,7 +7775,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9253e0e",
@@ -7601,7 +7823,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q00d1991",
@@ -7644,7 +7867,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4a8e94a",
@@ -7701,7 +7925,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5b09dfa",
@@ -7737,7 +7962,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q1dc02cb",
@@ -7788,7 +8014,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4afc5c9",
@@ -7832,7 +8059,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qcab257c",
@@ -7877,7 +8105,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2e16b35",
@@ -7922,7 +8151,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q5f99846",
@@ -7957,7 +8187,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qc868892",
@@ -8017,7 +8248,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qad2fdf9",
@@ -8074,7 +8306,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qfd3a770",
@@ -8123,7 +8356,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd4245c8",
@@ -8168,7 +8402,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qbb50522",
@@ -8212,7 +8447,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qcb148e2",
@@ -8255,7 +8491,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qe3817bc",
@@ -8289,7 +8526,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "facile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q74337e3",
@@ -8325,7 +8563,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q9d42331",
@@ -8361,7 +8600,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "facile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q74df07b",
@@ -8405,7 +8645,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qda45289",
@@ -8457,7 +8698,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q25f484c",
@@ -8493,7 +8735,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qeae1ff7",
@@ -8536,7 +8779,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q08cacee",
@@ -8580,7 +8824,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q1d0f98d",
@@ -8614,7 +8859,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q3bc875e",
@@ -8654,7 +8900,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q9a861c6",
@@ -8709,7 +8956,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2b8c376",
@@ -8761,7 +9009,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qdc5f725",
@@ -8804,7 +9053,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd6b5e8f",
@@ -8847,7 +9097,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q013cc44",
@@ -8883,7 +9134,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q88b6636",
@@ -8928,7 +9180,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8d9ae1f",
@@ -8981,7 +9234,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q2fef763",
@@ -9027,7 +9281,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qccb62d0",
@@ -9071,7 +9326,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qb87b65f",
@@ -9132,7 +9388,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q431ac39",
@@ -9176,7 +9433,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q9c9c076",
@@ -9227,7 +9485,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qa17a9da",
@@ -9270,7 +9529,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q11765e6",
@@ -9330,7 +9590,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q50866c9",
@@ -9365,7 +9626,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb097839",
@@ -9419,7 +9681,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc2290b0",
@@ -9469,7 +9732,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9a1c925",
@@ -9512,7 +9776,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q86fb04b",
@@ -9557,7 +9822,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q253ca51",
@@ -9619,7 +9885,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q714421a",
@@ -9664,7 +9931,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q97ccf4c",
@@ -9716,7 +9984,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8ff090b",
@@ -9758,7 +10027,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6dd35a3",
@@ -9807,7 +10077,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q0444f2d",
@@ -9861,7 +10132,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "qf40fd5c",
@@ -9897,7 +10169,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc85e0eb",
@@ -9941,7 +10214,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "qf72aefb",
@@ -9975,7 +10249,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q798017c",
@@ -10027,7 +10302,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q031f22f",
@@ -10072,7 +10348,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q0d37d09",
@@ -10116,7 +10393,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qe75a1f5",
@@ -10168,7 +10446,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb7cb056",
@@ -10217,7 +10496,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q87ac090",
@@ -10262,7 +10542,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q36f43bc",
@@ -10315,7 +10596,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qfb4c3be",
@@ -10360,7 +10642,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q006b7e7",
@@ -10413,7 +10696,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qac06c19",
@@ -10449,7 +10733,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q7e7e40b",
@@ -10511,7 +10796,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qfdfa91d",
@@ -10571,7 +10857,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3d642d0",
@@ -10614,7 +10901,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8bd1d6e",
@@ -10657,7 +10945,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "q9b3adc7",
@@ -10719,7 +11008,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6e5337b",
@@ -10762,7 +11052,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qf99ea1f",
@@ -10807,7 +11098,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q4d9f4cd",
@@ -10859,7 +11151,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6b7dde6",
@@ -10893,7 +11186,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "q9e0aa0b",
@@ -10950,7 +11244,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q573765e",
@@ -10999,7 +11294,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4274f8f",
@@ -11042,7 +11338,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qbe8c894",
@@ -11091,7 +11388,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q06153fe",
@@ -11151,7 +11449,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qced3a2c",
@@ -11194,7 +11493,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q25b259c",
@@ -11243,7 +11543,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qd9fb824",
@@ -11283,7 +11584,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q8dcf9ac",
@@ -11332,7 +11634,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q6033ea2",
@@ -11374,7 +11677,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q22c0f74",
@@ -11429,7 +11733,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa622017",
@@ -11474,7 +11779,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qebd4927",
@@ -11528,7 +11834,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q7d969d3",
@@ -11573,7 +11880,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qaf1a5be",
@@ -11626,7 +11934,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0c9c12a",
@@ -11679,7 +11988,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qca5ee87",
@@ -11724,7 +12034,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q2aafcc5",
@@ -11777,7 +12088,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4ff9cbf",
@@ -11829,7 +12141,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qf176f76",
@@ -11863,7 +12176,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qec01886",
@@ -11906,7 +12220,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4fe92e5",
@@ -11949,7 +12264,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qec02f37",
@@ -11992,7 +12308,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8a3e537",
@@ -12045,7 +12362,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q441b4f6",
@@ -12098,7 +12416,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6b0b71f",
@@ -12134,7 +12453,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qb060c6d",
@@ -12178,7 +12498,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q4dcd9ca",
@@ -12221,7 +12542,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qb88d8e3",
@@ -12257,7 +12579,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q845a439",
@@ -12293,7 +12616,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qcee7d8a",
@@ -12338,7 +12662,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qc80f397",
@@ -12400,7 +12725,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q9fe8f56",
@@ -12443,7 +12769,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q4a6ca08",
@@ -12486,7 +12813,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q6dae326",
@@ -12531,7 +12859,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qb7a1ed3",
@@ -12584,7 +12913,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb5a5946",
@@ -12636,7 +12966,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qbdb6cd1",
@@ -12680,7 +13011,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qbf48b65",
@@ -12734,7 +13066,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qcb3cafc",
@@ -12778,7 +13111,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5653e17",
@@ -12813,7 +13147,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qfe9c801",
@@ -12865,7 +13200,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qb5fa12b",
@@ -12899,7 +13235,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q20514d1",
@@ -12942,7 +13279,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qb8dc456",
@@ -12991,7 +13329,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q44cf28b",
@@ -13051,7 +13390,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q15ad6db",
@@ -13100,7 +13440,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qb36a37d",
@@ -13143,7 +13484,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qba981d7",
@@ -13180,7 +13522,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q49d3dfc",
@@ -13229,7 +13572,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q29801d6",
@@ -13287,7 +13631,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2a6242b",
@@ -13321,7 +13666,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q3f78360",
@@ -13355,7 +13701,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qe59de47",
@@ -13403,7 +13750,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q57036bd",
@@ -13461,7 +13809,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb3ee138",
@@ -13505,7 +13854,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q3d50498",
@@ -13539,7 +13889,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q858a048",
@@ -13582,7 +13933,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q1947b6f",
@@ -13616,7 +13968,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q54b1bcb",
@@ -13651,7 +14004,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q3662c9e",
@@ -13695,7 +14049,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q38ff984",
@@ -13740,7 +14095,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q0e55822",
@@ -13783,7 +14139,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qc91529b",
@@ -13824,7 +14181,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qc20232f",
@@ -13868,7 +14226,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q7ed48eb",
@@ -13902,7 +14261,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd3c0974",
@@ -13961,7 +14321,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q49ccd55",
@@ -13995,7 +14356,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qba64036",
@@ -14030,7 +14392,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q423c27c",
@@ -14077,7 +14440,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "q7dba346",
@@ -14117,7 +14481,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q361c928",
@@ -14166,7 +14531,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qfa83418",
@@ -14202,7 +14568,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qf33c659",
@@ -14238,7 +14605,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1a39ef8",
@@ -14272,7 +14640,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd9af3fe",
@@ -14308,7 +14677,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1c1d62c",
@@ -14342,7 +14712,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q934f37e",
@@ -14400,7 +14771,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q9f601b2",
@@ -14438,7 +14810,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qff9a4aa",
@@ -14480,7 +14853,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q22b69ce",
@@ -14521,7 +14895,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qd1917ee",
@@ -14571,7 +14946,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q08b529b",
@@ -14622,7 +14998,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0c01613",
@@ -14671,7 +15048,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q438838a",
@@ -14718,7 +15096,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9cb5417",
@@ -14752,7 +15131,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qb70c0ee",
@@ -14786,7 +15166,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qf545acc",
@@ -14830,7 +15211,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qea5b582",
@@ -14867,7 +15249,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9d93f3b",
@@ -14914,7 +15297,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6d20757",
@@ -14968,7 +15352,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q8112608",
@@ -15011,7 +15396,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa4e6c6b",
@@ -15054,7 +15440,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q04fe841",
@@ -15103,7 +15490,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9d3f53e",
@@ -15152,7 +15540,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q81f4bdd",
@@ -15201,7 +15590,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2c67be0",
@@ -15244,7 +15634,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qbda7c44",
@@ -15289,7 +15680,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q039fbb4",
@@ -15325,7 +15717,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q719f69d",
@@ -15382,7 +15775,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qf22d0c6",
@@ -15434,7 +15828,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q55f3ea7",
@@ -15489,7 +15884,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q84d9890",
@@ -15537,7 +15933,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb821f58",
@@ -15597,7 +15994,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q3b75dbc",
@@ -15656,7 +16054,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q63f738d",
@@ -15706,7 +16105,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qbba84fa",
@@ -15756,7 +16156,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9cb1ddd",
@@ -15792,7 +16193,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qe6eb64f",
@@ -15845,7 +16247,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3a9579e",
@@ -15897,7 +16300,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe2aac39",
@@ -15949,7 +16353,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5f9499b",
@@ -15992,7 +16397,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q7639916",
@@ -16037,7 +16443,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q027bfb5",
@@ -16081,7 +16488,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q4f7df07",
@@ -16123,7 +16531,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q592ee2d",
@@ -16172,7 +16581,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qcad06c1",
@@ -16215,7 +16625,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q6d5102f",
@@ -16258,7 +16669,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q6923fe3",
@@ -16311,7 +16723,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qd4330f2",
@@ -16367,7 +16780,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0af8b20",
@@ -16401,7 +16815,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q6a9e234",
@@ -16444,7 +16859,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "moyen"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q865c4cc",
@@ -16479,7 +16895,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8c30fd3",
@@ -16522,7 +16939,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3f33abe",
@@ -16565,7 +16983,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa66b90e",
@@ -16609,7 +17028,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9195868",
@@ -16654,7 +17074,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qde0854b",
@@ -16697,7 +17118,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q19013f6",
@@ -16746,7 +17168,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qe7cc80e",
@@ -16789,7 +17212,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qa75cda9",
@@ -16832,7 +17256,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qd601319",
@@ -16877,7 +17302,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qb7827bc",
@@ -16911,7 +17337,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qca19de6",
@@ -16945,7 +17372,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q437564b",
@@ -16990,7 +17418,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9a7858d",
@@ -17035,7 +17464,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qf3839d5",
@@ -17071,7 +17501,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q0487d39",
@@ -17116,7 +17547,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q488a722",
@@ -17159,7 +17591,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q8971da4",
@@ -17194,7 +17627,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qbe6e742",
@@ -17228,7 +17662,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qcdc3bdc",
@@ -17271,7 +17706,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qb470018",
@@ -17317,7 +17753,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qed50e1a",
@@ -17353,7 +17790,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q04a42a4",
@@ -17398,7 +17836,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0f195d5",
@@ -17441,7 +17880,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q81c4aac",
@@ -17484,7 +17924,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8031183",
@@ -17519,7 +17960,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qe39806f",
@@ -17562,7 +18004,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q52b9265",
@@ -17606,7 +18049,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q73c71bb",
@@ -17650,7 +18094,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q4f0ebca",
@@ -17695,7 +18140,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qcd0b069",
@@ -17744,7 +18190,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qfcdfd98",
@@ -17789,7 +18236,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6aaf6fd",
@@ -17823,7 +18271,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q405f9bf",
@@ -17866,7 +18315,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q75944e5",
@@ -17911,7 +18361,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q37a7802",
@@ -17954,7 +18405,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q15e70de",
@@ -17988,7 +18440,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q1f2501b",
@@ -18031,7 +18484,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q342e778",
@@ -18074,7 +18528,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q49a393f",
@@ -18117,7 +18572,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "qf2dcb67",
@@ -18162,7 +18618,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q0afd923",
@@ -18196,7 +18653,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q5f1aed4",
@@ -18239,7 +18697,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qa428585",
@@ -18282,7 +18741,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qe9eb551",
@@ -18325,7 +18785,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb4edf4f",
@@ -18369,7 +18830,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q4c3fc98",
@@ -18412,7 +18874,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q65829a8",
@@ -18456,7 +18919,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd573e1e",
@@ -18492,7 +18956,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qf8086c3",
@@ -18535,7 +19000,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd3ff60b",
@@ -18578,7 +19044,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qf96a69f",
@@ -18621,7 +19088,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qb390676",
@@ -18664,7 +19132,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qec17494",
@@ -18707,7 +19176,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q4ef62a7",
@@ -18752,7 +19222,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q848ed55",
@@ -18798,7 +19269,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qe836bfa",
@@ -18842,7 +19314,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q64e8507",
@@ -18888,7 +19361,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "valeur ou principe de base (liberté, égalité, démocratie)"
   },
   {
    "id": "q228dd6a",
@@ -18924,7 +19398,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q053b4a8",
@@ -18969,7 +19444,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qefa286a",
@@ -19012,7 +19488,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q2873bd8",
@@ -19055,7 +19532,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qc78662c",
@@ -19089,7 +19567,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q6348e73",
@@ -19135,7 +19614,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc3890c1",
@@ -19172,7 +19652,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd9c7128",
@@ -19216,7 +19697,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qd93c6e5",
@@ -19250,7 +19732,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "q8f2ac50",
@@ -19294,7 +19777,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qcfa237b",
@@ -19339,7 +19823,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q4d2af6d",
@@ -19384,7 +19869,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2dc449c",
@@ -19418,7 +19904,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q31ec311",
@@ -19461,7 +19948,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q9bd2dc1",
@@ -19504,7 +19992,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q817c3b5",
@@ -19548,7 +20037,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qc66df11",
@@ -19591,7 +20081,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q80d5cb8",
@@ -19635,7 +20126,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q04360df",
@@ -19672,7 +20164,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "q9c464f3",
@@ -19715,7 +20208,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0eab3a8",
@@ -19760,7 +20254,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qc4ede5b",
@@ -19803,7 +20298,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qbb69a44",
@@ -19839,7 +20335,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q23f261d",
@@ -19875,7 +20372,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q90cf2f9",
@@ -19911,7 +20409,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qda9fb67",
@@ -19954,7 +20453,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "qa5448dd",
@@ -19988,7 +20488,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "texte juridique ou article précis"
   },
   {
    "id": "qc7ac5f7",
@@ -20038,7 +20539,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "qb2cea63",
@@ -20082,7 +20584,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qc8972ea",
@@ -20130,7 +20633,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qdece202",
@@ -20164,7 +20668,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qcf1b40c",
@@ -20207,7 +20712,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q5085bd9",
@@ -20250,7 +20756,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q8d389ab",
@@ -20288,7 +20795,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3d46dac",
@@ -20331,7 +20839,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q9881e60",
@@ -20365,7 +20874,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qae0925d",
@@ -20410,7 +20920,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "q10d8e9b",
@@ -20453,7 +20964,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qd348c52",
@@ -20496,7 +21008,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q3b4e69a",
@@ -20539,7 +21052,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "symbole ou date historique à connaître en détail"
   },
   {
    "id": "qacd2e6b",
@@ -20582,7 +21096,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q5dea278",
@@ -20616,7 +21131,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "qdeb71a4",
@@ -20650,7 +21166,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qe9968e1",
@@ -20686,7 +21203,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qeb0dec3",
@@ -20722,7 +21240,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q9bb67de",
@@ -20759,7 +21278,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qfcbc0bb",
@@ -20793,7 +21313,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q5603a0b",
@@ -20827,7 +21348,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "q935814c",
@@ -20861,7 +21383,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2c802ca",
@@ -20895,7 +21418,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q60d01b0",
@@ -20929,7 +21453,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2525d60",
@@ -20963,7 +21488,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q07e5dc5",
@@ -20997,7 +21523,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "symbole ou fête nationale très connus"
   },
   {
    "id": "qed61d5f",
@@ -21040,7 +21567,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qe05612c",
@@ -21074,7 +21602,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q4aba0a4",
@@ -21120,7 +21649,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0ac38e9",
@@ -21154,7 +21684,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q19d9ae6",
@@ -21200,7 +21731,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qb6f0c07",
@@ -21250,7 +21782,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "géographie ou culture de base"
   },
   {
    "id": "q14ccc14",
@@ -21284,7 +21817,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qfc370a1",
@@ -21319,7 +21853,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q13177b0",
@@ -21353,7 +21888,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q666972b",
@@ -21387,7 +21923,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qc1b7447",
@@ -21422,7 +21959,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5856ab9",
@@ -21457,7 +21995,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3225323",
@@ -21500,7 +22039,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "qeba9e98",
@@ -21534,7 +22074,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q37b0752",
@@ -21568,7 +22109,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "nom propre peu connu (auteur, lieu, siège, chef-lieu)"
   },
   {
    "id": "q95a0caa",
@@ -21602,7 +22144,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "chiffre ou quantité"
   },
   {
    "id": "q98d8c31",
@@ -21636,7 +22179,8 @@
     "extraits": []
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q2c78c15",
@@ -21682,7 +22226,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q015e908",
@@ -21725,7 +22270,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q5ff2dd5",
@@ -21769,7 +22315,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q3949f34",
@@ -21813,7 +22360,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "qb845b23",
@@ -21856,7 +22404,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q740f8c0",
@@ -21899,7 +22448,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "qbcb88a8",
@@ -21942,7 +22492,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qcbec443",
@@ -21976,7 +22527,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "qb295c73",
@@ -22021,7 +22573,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q8905781",
@@ -22065,7 +22618,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q038a66e",
@@ -22109,7 +22663,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qdee9d92",
@@ -22144,7 +22699,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q7e9be14",
@@ -22188,7 +22744,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q9f7f9a2",
@@ -22231,7 +22788,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   },
   {
    "id": "q77dcefd",
@@ -22274,7 +22832,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "règle administrative précise (délai, condition, institution spécialisée)"
   },
   {
    "id": "q2c98853",
@@ -22317,7 +22876,8 @@
     ]
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q0c1853c",
@@ -22351,7 +22911,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "q3670187",
@@ -22397,7 +22958,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "moyen",
+   "difficulte_type": "connaissance civique courante (institutions, droits, vie quotidienne)"
   },
   {
    "id": "qd860287",
@@ -22432,7 +22994,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q7eda6c3",
@@ -22477,7 +23040,8 @@
     ]
    },
    "qcm": true,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "vie quotidienne de base (école, santé, vote, travail)"
   },
   {
    "id": "q59a6e9d",
@@ -22511,7 +23075,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "difficile",
+   "difficulte_type": "date ou année précise"
   },
   {
    "id": "q4ca638f",
@@ -22545,7 +23110,8 @@
     "extraits": []
    },
    "qcm": false,
-   "difficulte": "difficile"
+   "difficulte": "facile",
+   "difficulte_type": "règle de vie ou bon sens"
   }
  ]
 }

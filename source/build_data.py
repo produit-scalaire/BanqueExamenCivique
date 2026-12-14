@@ -145,12 +145,63 @@ QCM = re.compile(r"(:\s*$|proposition|parmi|lequel|laquelle|lesquels|lesquelles|
 for r in recs:
     r['qcm'] = bool(QCM.search(r['question']))
 
-# 5) Difficulté estimée. Aucune source (listes officielles, jeux data.gouv.fr) ne donne de niveau de difficulté par
-#    question : c'est une estimation, signalée comme telle dans la page. Règle : la liste officielle la plus accessible
-#    où figure la question (CSP → facile, CR → moyen, naturalisation seule → difficile).
-DIFF = {'csp': 'facile', 'cr': 'moyen', 'nat': 'difficile'}
+# 5) Difficulté estimée. Aucune source (listes officielles, jeux data.gouv.fr, livres) ne donne de niveau de difficulté
+#    par question : c'est une estimation, signalée comme telle dans la page. Elle dépend du TYPE de fait demandé,
+#    reconnu par mots-clés dans l'intitulé (première règle qui s'applique) : une date précise ou un chiffre est
+#    difficile, un symbole ou une règle de bon sens est facile, le fonctionnement des institutions est moyen.
+DIFF_REGLES = [
+    # (niveau, type de question, motif) : la première règle qui reconnaît l'intitulé donne le niveau.
+    ('difficile', "date ou année précise",
+     r"en quelle année|quelle année|l'année \d|de quand date|depuis quand|depuis le \d|à quelle date|à quelle occasion|"
+     r"quand .*(créée?|établie?|fondée?)|quand sont élus|journée de l'europe|célèbre-t-on officiellement"),
+    ('difficile', "chiffre ou quantité",
+     r"\bcombien\b(?! de temps)|population|classement|\d+(e|ème) département|majorité numérique|congé paternité|"
+     r"(durée|temps).*sénateurs"),
+    ('difficile', "texte juridique ou article précis",
+     r"\barticle\b|extraite de la constitution|loi de 1905|charte de l'environnement|\bcitation|adopté sous|"
+     r"qu'est-ce que l'état de droit|expression de :|droits civils et politiques|arrestation arbitraire|"
+     r"organisation administrative|intérim|financer :|modifier la constitution"),
+    ('difficile', "règle administrative précise (délai, condition, institution spécialisée)",
+     r"déclarer son enfant|instruction (des enfants )?(est )?obligatoire de|âge commence l'instruction|"
+     r"se présenter (aux élections|à l'élection)|candidat aux élections|prud'hommes|difficultés financières|"
+     r"rôle principal du département|qui gère les collèges|désignés les maires|tiers payant|congé parental"),
+    ('difficile', "nom propre peu connu (auteur, lieu, siège, chef-lieu)",
+     r"chef-lieu|est le siège|qui a (peint|composé|aboli|rendu|écrit)|quel président|rouget de lisle|couronnés|ariane|"
+     r"brésil|port .*traite|philosophe|cézanne|chagall|yourcenar|sur quel site|préhistoriques|"
+     r"devise de l.union|hymne de l.union"),
+    ('moyen', "symbole ou date historique à connaître en détail",
+     r"complétez|symbole religieux|où peut-on voir|sur quel document|champs élysées|que porte marianne|que commémore|fondateur|"
+     r"révolution française|guerre mondiale|11 novembre|8 mai|débarquement|shoah"),
+    ('facile', "symbole ou fête nationale très connus",
+     r"devise|drapeau|marianne|marseillaise|hymne|symbole|fête nationale|\b14 juillet\b|\bcoq\b|capitale|qu'est-ce que paris|"
+     r"tour eiffel|joconde|langue (officielle|française)|monnaie utilisée|noël|1er mai|^quelle fête est"),
+    ('facile', "valeur ou principe de base (liberté, égalité, démocratie)",
+     r"^(qu'est-ce que|que signifie) (la |l')?(liberté|égalité)|fraternité|principe d.égalité|liberté permet à chacun|"
+     r"liberté d.expression( :|\s*\?)|liberté de circulation|régime (politique )?de la france|dirigeants sont élus|droits? (individuels|fondamental)\b"),
+    ('facile', "règle de vie ou bon sens",
+     r"^(a-t-on|peut-on|est-ce|est-il|faut-il|une personne (a-t-elle|peut-elle)|un enfant peut-il|une femme (peut-elle|majeure)|"
+     r"certains métiers|tous les citoyens|en france, (est-ce|il est))|^(jeter|déposer)|que doit faire|que doit-on faire|"
+     r"qui doit respecter la loi|travail non déclaré|travailler sans être déclaré|ne respecte pas la loi|infraction la plus grave|"
+     r"déchets|environnement|lave-vaisselle|machine à laver|fumer|stationnement|code de la route|réseaux sociaux|"
+     r"témoin de violences|assistance à personne|maintien de l.ordre|rôle de la police|qui sanctionne|"
+     r"refuse d.embaucher|devoirs principaux|constitue une (obligation|participation)|à quoi sert un titre"),
+    ('facile', "vie quotidienne de base (école, santé, vote, travail)",
+     r"pour qui l.école|cantine|enfant inscrit|école maternelle|fin du lycée|ne parlent pas français|parents d.élève|"
+     r"interdit aux parents|motif d.absence|situation de handicap|urgences|numéro d.urgence|non urgent|vaccinations|"
+     r"âge .*(voter|électeur)|droit de voter|âge de la majorité|qui peut voter|nécessaire pour voter aux élections( présidentielles)? \?|"
+     r"élu lors des élections présidentielles|qui dirige la commune|aidé par france travail|mission de france travail|demander le divorce"),
+    ('facile', "géographie ou culture de base",
+     r"quel(le)? (ville|fleuve|océan|pays) (est|coule|borde|traverse|a une frontière)|quelle île est française|mer ou océan|"
+     r"frontières? terrestres?|continent se situe|mer au sud|port maritime \?|10 plus grandes|musée est situé à paris|où se situe la corse|"
+     r"(chanteuse|écrivain|plat) .*(célèbre|française?|spécialité)|qu'est-ce que le louvre|personnages? (historiques est français|a un lien)|"
+     r"qui était napoléon|président de la ve république \?"),
+]
+DIFF_RE = [(n, t, re.compile(m, re.I)) for n, t, m in DIFF_REGLES]
+DIFF_DEFAUT = ('moyen', "connaissance civique courante (institutions, droits, vie quotidienne)")
 for r in recs:
-    r['difficulte'] = DIFF[next(l for l in ['csp', 'cr', 'nat'] if l in r['niveaux'])]
+    q = r['question'].replace('’', "'")
+    n, t = next(((n, t) for n, t, m in DIFF_RE if m.search(q)), DIFF_DEFAUT)
+    r['difficulte'] = n; r['difficulte_type'] = t
 
 out = {
     'version': datetime.date.today().isoformat(),
@@ -162,8 +213,10 @@ out = {
     'contexte_licence': CTX['meta']['licence'],
     'difficultes': {'facile': 'Facile', 'moyen': 'Moyen', 'difficile': 'Difficile'},
     'difficulte_methode': "Estimation, pas une donnée officielle : aucune source ne publie de niveau de difficulté par question. "
-                          "Facile = la question figure dans la liste CSP ; moyen = dans la liste CR mais pas CSP ; "
-                          "difficile = seulement dans la liste naturalisation.",
+                          "Le niveau dépend du type de fait demandé, reconnu automatiquement dans l'intitulé : "
+                          "facile pour un symbole connu ou une règle de bon sens, difficile pour une date précise, un chiffre, "
+                          "un texte juridique ou un nom peu connu, moyen pour le reste.",
+    'difficulte_regles': [{'niveau': n, 'type': t} for n, t, _ in DIFF_REGLES] + [{'niveau': DIFF_DEFAUT[0], 'type': DIFF_DEFAUT[1]}],
     'questions': recs,
 }
 json.dump(out, open(os.path.join(ROOT, 'questions.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
